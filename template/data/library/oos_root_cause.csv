@@ -1,0 +1,55 @@
+oos_root_cause_code,oos_root_cause_description,responsible_team
+1,Store Order Non-Fulfillment,
+1.1,Insufficient Case Fulfillment,
+1.1.1,Substitution Incomplete,
+1.1.1.1,Original article stock left in DC,NWO
+1.1.1.2,Extension of the given substitution time period is necessary,NSCM
+1.1.1.3,Maintenance issue of substitution,NSCM
+1.1.1.4,Issue follow-up article (potential further enhancements),NSCM
+1.1.2,Article Discontinued,
+1.1.2.1,Article discontinued on store level,
+1.1.2.2,Material status store need to be adjusted,NSCM
+1.1.3,Pick to Zero,
+1.1.3.1,Pick to Zero DC order non-fulfilment,NBUY
+1.1.3.2,Pick to Zero DC stock not picked,NWO
+1.1.5,DC Stock Not Picked,
+1.1.5.1,Blocked stock,NWO
+1.1.5.2,Stock in other location than Main Stock,NWO
+1.1.5.3,Discontinued article stock left in DC,NWO
+1.1.5.4,Fairshare reduction,NSCM
+1.1.5.5,ATP check decrease,NSCM
+1.1.5.6,Waving shortages,NWO
+1.1.5.7,DC Execution,NWO
+1.1.5.8,Logistics,
+1.1.6,DC Order Non-Fulfillment,
+1.1.6.1,Delayed delivery carrier,NSCM
+1.1.6.2,Delayed delivery supplier,NBUY
+1.1.6.3,Underdelivery,NBUY
+1.1.6.4,Order deleted,NBUY
+1.1.7,DC Order Inaccuracy,
+1.1.7.1,Manual DC order decrease,NSCM
+1.1.7.2,PO Housekeeping,NSCM
+1.1.7.3,Underplanned DC Demand,NSCM
+1.1.8,DC Order Inability,
+1.1.8.1,DC no active contract,NBUY
+1.1.8.2,DC master data: more than one active contract,
+1.1.8.3,DC contract amount delivered,NBUY
+1.1.8.4,DC temporary unavailable,NBUY
+1.1.8.5,DC orderable again,NBUY
+1.1.8.6,DC short term listing,NBUY
+1.1.8.7,DC master data issue,NBUY
+1.1.9,Missing ASN Information,
+1.2,Manual Store Order Decrease,NSCM
+1.3,Direct Store Delivery,NBUY
+1.4,Special Buy Display Non-Fulfillment,
+2,Store Order Inaccuracy,
+2.1,Under-planned Store Demand,NSCM
+2.2,Overestimated Store Stock-on-Hand,
+2.2.1,Store Wastage,
+2.2.1.1,Store Write-Offs,NSCM
+2.2.1.2,Store Inventory Differences,NSO
+2.2.2,Inaccurate Store Stock-on-Hand,NSO
+2.3,Store Order Inaccuracy - Unassigned,NSO
+3,Store Order Inability,
+3.1,Temporarily Unavailable for Store,NBUY
+3.3,Store Order Inability - Unassigned,NSCM

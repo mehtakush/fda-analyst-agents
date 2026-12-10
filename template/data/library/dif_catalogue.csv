@@ -1,0 +1,186 @@
+dif,event_group,day_index,segment,term_pair
+ZUSR:BASE:ADV:ADELAIDECUP1_SA,Adelaide Cup Day,1,,
+ZUSR:BASE:ADV:ADELAIDECUP2_SA,Adelaide Cup Day,2,,
+ZUSR:BASE:ADV:ADELAIDESHOW1,Royal Adelaide Show,1,,
+ZUSR:BASE:ADV:ADELAIDESHOW2,Royal Adelaide Show,2,,
+ZUSR:BASE:ADV:ADELAIDESHOW3,Royal Adelaide Show,3,,
+ZUSR:BASE:ADV:ADELAIDESHOW4,Royal Adelaide Show,4,,
+ZUSR:BASE:ADV:ANZAC1_NATIONAL,Anzac Day,1,,
+ZUSR:BASE:ADV:ANZAC2_NATIONAL,Anzac Day,2,,
+ZUSR:BASE:ADV:ANZAC3_NATIONAL,Anzac Day,3,,
+ZUSR:BASE:ADV:AUDAY1_NATIONAL,Australia Day,1,,
+ZUSR:BASE:ADV:AUDAY2_NATIONAL,Australia Day,2,,
+ZUSR:BASE:ADV:AUDAY3_NATIONAL,Australia Day,3,,
+ZUSR:BASE:ADV:AUDAYOBS2,Australia Day (observed),2,,
+ZUSR:BASE:ADV:BATHURST1,Bathurst Races,1,,
+ZUSR:BASE:ADV:BATHURST2,Bathurst Races,2,,
+ZUSR:BASE:ADV:BATHURST3,Bathurst Races,3,,
+ZUSR:BASE:ADV:BERWICKSHOW1,Berwick Show,1,,
+ZUSR:BASE:ADV:BERWICKSHOW2,Berwick Show,2,,
+ZUSR:BASE:ADV:CANBERRADAY1_ACT,Canberra Day,1,,
+ZUSR:BASE:ADV:CANBERRADAY2_ACT,Canberra Day,2,,
+ZUSR:BASE:ADV:CANBERRADAY3_ACT,Canberra Day,3,,
+ZUSR:BASE:ADV:CANBERRADAY4_ACT,Canberra Day,4,,
+ZUSR:BASE:ADV:CHERRYFEST1,Cherry Festival,1,,
+ZUSR:BASE:ADV:CHERRYFEST2,Cherry Festival,2,,
+ZUSR:BASE:ADV:CHERRYFEST3,Cherry Festival,3,,
+ZUSR:BASE:ADV:CMCROCKS1,CMC Rocks (Country Music Festival),1,,
+ZUSR:BASE:ADV:CMCROCKS2,CMC Rocks (Country Music Festival),2,,
+ZUSR:BASE:ADV:CMCROCKS3,CMC Rocks (Country Music Festival),3,,
+ZUSR:BASE:ADV:DALBYSHOW1,Dalby Show public holiday,1,,
+ZUSR:BASE:ADV:EINBUNPIN1,Einbunpin Festival,1,,
+ZUSR:BASE:ADV:EINBUNPIN2,Einbunpin Festival,2,,
+ZUSR:BASE:ADV:EINBUNPIN3,Einbunpin Festival,3,,
+ZUSR:BASE:ADV:EKKAWED_QLD1,The Royal Queensland Show,1,,
+ZUSR:BASE:ADV:EKKAWED_QLD2,The Royal Queensland Show,2,,
+ZUSR:BASE:ADV:EKKAWED_QLD3,The Royal Queensland Show,3,,
+ZUSR:BASE:ADV:FATHDAY1_NATIONAL,Father's Day,1,,
+ZUSR:BASE:ADV:FATHDAY2_NATIONAL,Father's Day,2,,
+ZUSR:BASE:ADV:GCSHOW1,Gold Coast Show,1,,
+ZUSR:BASE:ADV:GCSHOW2,Gold Coast Show,2,,
+ZUSR:BASE:ADV:GCSHOW3,Gold Coast Show,3,,
+ZUSR:BASE:ADV:GCSHOW4,Gold Coast Show,4,,
+ZUSR:BASE:ADV:GCSHOW5,Gold Coast Show,5,,
+ZUSR:BASE:ADV:GLENELGPAGEANT1,Glenelg Christmas Pageant,1,,
+ZUSR:BASE:ADV:GRANDFINEVE1_VIC,AFL Grand Final Day,1,,
+ZUSR:BASE:ADV:GRANDFINEVE2_VIC,AFL Grand Final Day,2,,
+ZUSR:BASE:ADV:GRANDFINEVE3_VIC,AFL Grand Final Day,3,,
+ZUSR:BASE:ADV:GRANDFINEVE4_VIC,AFL Grand Final Day,4,,
+ZUSR:BASE:ADV:GRANDFINEVE5_VIC,AFL Grand Final Day,5,,
+ZUSR:BASE:ADV:GYMPIEMUSTER1,Gympie Muster,1,,
+ZUSR:BASE:ADV:GYMPIEMUSTER2,Gympie Muster,2,,
+ZUSR:BASE:ADV:GYMPIEMUSTER3,Gympie Muster,3,,
+ZUSR:BASE:ADV:GYMPIEMUSTER4,Gympie Muster,4,,
+ZUSR:BASE:ADV:GYMPIESHOW1,Gympie Show,1,,
+ZUSR:BASE:ADV:GYMPIESHOW2,Gympie Show,2,,
+ZUSR:BASE:ADV:GYMPIESHOW3,Gympie Show,3,,
+ZUSR:BASE:ADV:HALLOWN1_NATIONAL,Halloween,1,,
+ZUSR:BASE:ADV:JACARANDA1,Jacaranda Festival,1,,
+ZUSR:BASE:ADV:JACARANDA2,Jacaranda Festival,2,,
+ZUSR:BASE:ADV:JACARANDA3,Jacaranda Festival,3,,
+ZUSR:BASE:ADV:JACARANDA4,Jacaranda Festival,4,,
+ZUSR:BASE:ADV:JACARANDA5,Jacaranda Festival,5,,
+ZUSR:BASE:ADV:JACARANDA6,Jacaranda Festival,6,,
+ZUSR:BASE:ADV:KINGBDAY1,King's Birthday,1,,
+ZUSR:BASE:ADV:KINGBDAY2,King's Birthday,2,,
+ZUSR:BASE:ADV:KINGBDAY3,King's Birthday,3,,
+ZUSR:BASE:ADV:KINGBDAY4,King's Birthday,4,,
+ZUSR:BASE:ADV:LABORDAY1,Labour Day,1,,
+ZUSR:BASE:ADV:LABORDAY2,Labour Day,2,,
+ZUSR:BASE:ADV:LABORDAY3,Labour Day,3,,
+ZUSR:BASE:ADV:LABORDAY4,Labour Day,4,,
+ZUSR:BASE:ADV:MACKAYSHOW1,Mackay Show public holiday,1,,
+ZUSR:BASE:ADV:MACKAYSHOW2,Mackay Show public holiday,2,,
+ZUSR:BASE:ADV:MELCUP1_VIC,Melbourne Cup Day,1,,
+ZUSR:BASE:ADV:MELCUP2_VIC,Melbourne Cup Day,2,,
+ZUSR:BASE:ADV:MELCUP3_VIC,Melbourne Cup Day,3,,
+ZUSR:BASE:ADV:MELCUP4_VIC,Melbourne Cup Day,4,,
+ZUSR:BASE:ADV:MELCUP5_VIC,Melbourne Cup Day,5,,
+ZUSR:BASE:ADV:MERIMBULAJAZZ1,Merimbula Jazz Festival,1,,
+ZUSR:BASE:ADV:MOTHDAY1_NATIONAL,Mother's Day,1,,
+ZUSR:BASE:ADV:MOTHDAY2_NATIONAL,Mother's Day,2,,
+ZUSR:BASE:ADV:MOTHDAY3_NATIONAL,Mother's Day,3,,
+ZUSR:BASE:ADV:MOTOGP1,MOTOGP WEEK,1,,
+ZUSR:BASE:ADV:MOTOGP2,MOTOGP WEEK,2,,
+ZUSR:BASE:ADV:MOTOGP3,MOTOGP WEEK,3,,
+ZUSR:BASE:ADV:MULLETFEST1,Mulletfest,1,,
+ZUSR:BASE:ADV:MUNDIMUNDI1,Mundi Mundi Bash (Broken Hill),1,,
+ZUSR:BASE:ADV:MUNDIMUNDI2,Mundi Mundi Bash (Broken Hill),2,,
+ZUSR:BASE:ADV:MUNDIMUNDI3,Mundi Mundi Bash (Broken Hill),3,,
+ZUSR:BASE:ADV:MUNDIMUNDI4,Mundi Mundi Bash (Broken Hill),4,,
+ZUSR:BASE:ADV:NAROOMAOYSTER1,Narooma Oyster Festival,1,,
+ZUSR:BASE:ADV:NAROOMAOYSTER2,Narooma Oyster Festival,2,,
+ZUSR:BASE:ADV:NAROOMAOYSTER3,Narooma Oyster Festival,3,,
+ZUSR:BASE:ADV:NOSTALGIAFEST1,Nostalgia Festival,1,,
+ZUSR:BASE:ADV:NOSTALGIAFEST2,Nostalgia Festival,2,,
+ZUSR:BASE:ADV:NOSTALGIAFEST3,Nostalgia Festival,3,,
+ZUSR:BASE:ADV:NOSTALGIAFEST4,Nostalgia Festival,4,,
+ZUSR:BASE:ADV:NOSTALGIAFEST5,Nostalgia Festival,5,,
+ZUSR:BASE:ADV:PARKESELVIS1,Parkes Elvis Festival,1,,
+ZUSR:BASE:ADV:PARKESELVIS2,Parkes Elvis Festival,2,,
+ZUSR:BASE:ADV:PARKESELVIS3,Parkes Elvis Festival,3,,
+ZUSR:BASE:ADV:PARKESSHOW1,Parkes Show Day - 1/2 Day Public Holiday,1,,
+ZUSR:BASE:ADV:RECONDAY1_ACT,Reconciliation Day,1,,
+ZUSR:BASE:ADV:RECONDAY2_ACT,Reconciliation Day,2,,
+ZUSR:BASE:ADV:RECONDAY3_ACT,Reconciliation Day,3,,
+ZUSR:BASE:ADV:RELISHFOODWINE1,Relish Food and Wine Festival,1,,
+ZUSR:BASE:ADV:RELISHFOODWINE2,Relish Food and Wine Festival,2,,
+ZUSR:BASE:ADV:RELISHFOODWINE3,Relish Food and Wine Festival,3,,
+ZUSR:BASE:ADV:ROCKHAMPTONSHOW1,Rockhampton Agricultural Show,1,,
+ZUSR:BASE:ADV:ROCKHAMPTONSHOW2,Rockhampton Agricultural Show,2,,
+ZUSR:BASE:ADV:SCHOOLIES1,Schoolies / School Leavers,1,,
+ZUSR:BASE:ADV:SCHOOLIES2,Schoolies / School Leavers,2,,
+ZUSR:BASE:ADV:SCHOOLIES3,Schoolies / School Leavers,3,,
+ZUSR:BASE:ADV:SCHOOLIES4,Schoolies / School Leavers,4,,
+ZUSR:BASE:ADV:SCHOOLIES5,Schoolies / School Leavers,5,,
+ZUSR:BASE:ADV:SH1_BTSNW_T1T2,school_holiday,1,back_to_school_non_weekend,Between Term 1 and Term 2 | T1-T2
+ZUSR:BASE:ADV:SH1_BTSNW_T3T4,school_holiday,1,back_to_school_non_weekend,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH1_BTSW1_T1T2,school_holiday,1,back_to_school_weekend_1,Between Term 1 and Term 2 | T1-T2
+ZUSR:BASE:ADV:SH1_BTSW1_T2T3,school_holiday,1,back_to_school_weekend_1,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH1_BTSW1_T3T4,school_holiday,1,back_to_school_weekend_1,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH1_BTSW1_T4T1,school_holiday,1,back_to_school_weekend_1,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH1_BTSW2_T1T2,school_holiday,1,back_to_school_weekend_2,Between Term 1 and Term 2 | T1-T2
+ZUSR:BASE:ADV:SH1_BTSW2_T2T3,school_holiday,1,back_to_school_weekend_2,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH1_BTSW2_T3T4,school_holiday,1,back_to_school_weekend_2,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH1_BTSW2_T4T1,school_holiday,1,back_to_school_weekend_2,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH1_BTSW3_T2T3,school_holiday,1,back_to_school_weekend_3,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH1_BTSW3_T4T1,school_holiday,1,back_to_school_weekend_3,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH1_SHW1_T1T2,school_holiday,1,school_holiday_weekend_1,Between Term 1 and Term 2 | T1-T2
+ZUSR:BASE:ADV:SH1_SHW1_T2T3,school_holiday,1,school_holiday_weekend_1,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH1_SHW1_T3T4,school_holiday,1,school_holiday_weekend_1,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH1_SHW1_T4T1,school_holiday,1,school_holiday_weekend_1,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH1_SHW2_T1T2,school_holiday,1,school_holiday_weekend_2,Between Term 1 and Term 2 | T1-T2
+ZUSR:BASE:ADV:SH1_SHW2_T2T3,school_holiday,1,school_holiday_weekend_2,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH1_SHW2_T3T4,school_holiday,1,school_holiday_weekend_2,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH1_SHW2_T4T1,school_holiday,1,school_holiday_weekend_2,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH2_BTSNW_T3T4,school_holiday,2,back_to_school_non_weekend,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH2_BTSNW_T4T1,school_holiday,2,back_to_school_non_weekend,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH2_BTSW1_T1T2,school_holiday,2,back_to_school_weekend_1,Between Term 1 and Term 2 | T1-T2
+ZUSR:BASE:ADV:SH2_BTSW1_T2T3,school_holiday,2,back_to_school_weekend_1,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH2_BTSW1_T3T4,school_holiday,2,back_to_school_weekend_1,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH2_BTSW1_T4T1,school_holiday,2,back_to_school_weekend_1,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH2_BTSW2_T1T2,school_holiday,2,back_to_school_weekend_2,Between Term 1 and Term 2 | T1-T2
+ZUSR:BASE:ADV:SH2_BTSW2_T2T3,school_holiday,2,back_to_school_weekend_2,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH2_BTSW2_T3T4,school_holiday,2,back_to_school_weekend_2,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH2_BTSW2_T4T1,school_holiday,2,back_to_school_weekend_2,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH2_BTSW3_T2T3,school_holiday,2,back_to_school_weekend_3,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH2_BTSW3_T4T1,school_holiday,2,back_to_school_weekend_3,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH2_SHW1_T1T2,school_holiday,2,school_holiday_weekend_1,Between Term 1 and Term 2 | T1-T2
+ZUSR:BASE:ADV:SH2_SHW1_T2T3,school_holiday,2,school_holiday_weekend_1,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH2_SHW1_T3T4,school_holiday,2,school_holiday_weekend_1,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH2_SHW1_T4T1,school_holiday,2,school_holiday_weekend_1,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:SH2_SHW2_T1T2,school_holiday,2,school_holiday_weekend_2,Between Term 1 and Term 2 | T1-T2
+ZUSR:BASE:ADV:SH2_SHW2_T2T3,school_holiday,2,school_holiday_weekend_2,Between Term 2 and Term 3 | T2-T3
+ZUSR:BASE:ADV:SH2_SHW2_T3T4,school_holiday,2,school_holiday_weekend_2,Between Term 3 and Term 4 | T3-T4
+ZUSR:BASE:ADV:SH2_SHW2_T4T1,school_holiday,2,school_holiday_weekend_2,Summer break | After Term 4 to Before Term 1
+ZUSR:BASE:ADV:STANTHORPESHOW1,Stannthorpe Show Holiday,1,,
+ZUSR:BASE:ADV:STEAMFEST1,Maitland Steamfest,1,,
+ZUSR:BASE:ADV:STKILDAFEST,St Kilda Festival,1,,
+ZUSR:BASE:ADV:STOFORIGG1_1,State of Origin Game 1,1,,
+ZUSR:BASE:ADV:STOFORIGG1_2,State of Origin Game 1,2,,
+ZUSR:BASE:ADV:STOFORIGG1_3,State of Origin Game 1,3,,
+ZUSR:BASE:ADV:STOFORIGG2_1,State of Origin Game 2,1,,
+ZUSR:BASE:ADV:STOFORIGG3_1,State of Origin Game 3,1,,
+ZUSR:BASE:ADV:STOFORIGG3_2,State of Origin Game 3,2,,
+ZUSR:BASE:ADV:SUNSHINECOASTSHOW,Sunshine Coast Agricultural Show,1,,
+ZUSR:BASE:ADV:TOOWOOMBASHOW1,Toowoomba Show Holiday,1,,
+ZUSR:BASE:ADV:TOURDOWNUNDER1,Tour Down Under,1,,
+ZUSR:BASE:ADV:TOURDOWNUNDER2,Tour Down Under,2,,
+ZUSR:BASE:ADV:TOURDOWNUNDER3,Tour Down Under,3,,
+ZUSR:BASE:ADV:TOURDOWNUNDER4,Tour Down Under,4,,
+ZUSR:BASE:ADV:TOURDOWNUNDER5,Tour Down Under,5,,
+ZUSR:BASE:ADV:TOURDOWNUNDER6,Tour Down Under,6,,
+ZUSR:BASE:ADV:TOWNSVILLESHOW,Townsville Show public holiday,1,,
+ZUSR:BASE:ADV:VALDAY1_NATIONAL,Valentine's Day,1,,
+ZUSR:BASE:ADV:VALDAY2_NATIONAL,Valentine's Day,2,,
+ZUSR:BASE:ADV:WARRNAMBOOLRACES1,Warrnambool May Races,1,,
+ZUSR:BASE:ADV:WARRNAMBOOLRACES2,Warrnambool May Races,2,,
+ZUSR:BASE:ADV:WARRNAMBOOLRACES3,Warrnambool May Races,3,,
+ZUSR:BASE:ADV:WARWICKSHOW1,Warwick Show Holiday,1,,
+ZUSR:BASE:ADV:WESTERNAUDAY1_WA,Western Australia Day,1,,
+ZUSR:BASE:ADV:WESTERNAUDAY2_WA,Western Australia Day,2,,
+ZUSR:BASE:ADV:WESTERNAUDAY3_WA,Western Australia Day,3,,
+ZUSR:BASE:ADV:WESTERNAUDAY4_WA,Western Australia Day,4,,
+ZUSR:BASE:ADV:WINTERMAGIC1,Winter Magic Festival,1,,
+ZUSR:BASE:ADV:WINTERMAGIC2,Winter Magic Festival,2,,
+ZUSR:BASE:ADV:WINTERMAGIC3,Winter Magic Festival,3,,

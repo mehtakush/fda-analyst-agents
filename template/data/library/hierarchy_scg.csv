@@ -1,0 +1,511 @@
+scg_code,sub_commodity_group,cg_code
+00010101,Spirits,000101
+00010102,Liqueurs & Schnapps,000101
+00010103,Ready to drink,000101
+00010201,Sparkling wine,000102
+00010301,Red Wine,000103
+00010302,White Wine,000103
+00010303,Rosé Wine,000103
+00010304,Fortified Wine,000103
+00010305,Wine based drinks & Wine assorted,000103
+00010401,Beer,000104
+00010402,Beer Alternatives,000104
+00010403,Cider,000104
+00025601,White Bread,000256
+00025602,Brown Bread,000256
+00025603,Special Bread,000256
+00025604,Savoury Snacks,000256
+00025605,Pastry Goods,000256
+00025606,Rolls,000256
+00025701,Par Bake,000257
+00025702,Bread,000257
+00025703,Fresh Pastry Goods,000257
+00025704,Fresh Small Baked Goods,000257
+00025705,Ambient Pastries,000257
+00025706,Ambient Cakes,000257
+00025707,Ambient Bread,000257
+00025708,Branded Bread,000257
+00025709,Rolls,000257
+00025710,Sandwich Alternatives,000257
+00025711,Fresh Cakes,000257
+00025712,Biscuits,000257
+00028901,Flour,000289
+00028902,Baking Ingredients,000289
+00028903,Sugar & Sweeteners,000289
+00028904,Prepared Desserts,000289
+00028905,Baking Mixes,000289
+00034501,Instant Coffee,000345
+00034502,Filter Coffee,000345
+00034503,Hot Beverages Coffee-Based,000345
+00034504,Powder Mixes,000345
+00034505,Coffee Capsules,000345
+00034506,Single Serve & Ready to Drink,000345
+00034601,Herbal Tea,000346
+00034602,Black Tea,000346
+00034603,Instant Tea Mix,000346
+00034604,Fruit Tea,000346
+00034605,Green Tea,000346
+00034606,Mixed Varieties,000346
+00035301,Fruit Spreads,000353
+00035302,Honey,000353
+00035303,Syrup & Toppings,000353
+00035304,Nut Spreads,000353
+00035305,Savoury Spreads,000353
+00035306,Sweet Spreads,000353
+00039001,Cereals,000390
+00039002,Hot Cereals & Oatmeal,000390
+00039003,"Snack, Nutritional & Cereal Bars",000390
+00039004,Healthy Snacking,000390
+00045001,Long Life Cheese,000450
+00045002,Long Life Milk,000450
+00045003,Long Life Cream,000450
+00045004,Milk Alternatives,000450
+00045101,Plain Yogurts,000451
+00045102,Fruit Yogurts,000451
+00045103,Yogurt Alternatives,000451
+00045104,Quark,000451
+00045501,Fresh Eggs,000455
+00045502,Processed Eggs,000455
+00046001,Margarine & Plant based Fats,000460
+00048301,Milk Drinks,000483
+00048302,Milk,000483
+00048303,Cream,000483
+00048304,Butter & Animal Fats,000483
+00048401,Hard Cheese,000484
+00048402,Soft Cheese,000484
+00048403,Cream Cheese,000484
+00048404,Processed Cheese,000484
+00048405,Other Cheese Products,000484
+00048406,Block Cheddar,000484
+00048407,Grated & Shredded,000484
+00048408,Ingredients,000484
+00048409,Sliced,000484
+00048410,Snacking,000484
+00048411,Cheese Specialties,000484
+00048412,Cheese Alternatives,000484
+00056901,Aspic Products,000569
+00056902,Grilled Sausage,000569
+00056903,Boiled Sausage,000569
+00056904,Cooked Sausage,000569
+00056905,Raw Sausage,000569
+00056906,Frankfurter Sausages,000569
+00056907,"Ham, Cooked & Cured",000569
+00056908,"Ham, Raw, Cured & Air Dried",000569
+00056909,Other Cured Meat Products,000569
+00056910,Other Sausages,000569
+00056911,Bacon & Uncooked Ham,000569
+00056912,Sliced Meats & Sliced Sausages,000569
+00056913,Cooked Ham,000569
+00056914,"Sausages Fermented, Cured & Smoked",000569
+00056915,Continental Meats,000569
+00056916,Cooked Sliced Meats,000569
+00056917,Pate,000569
+00056918,Meat Other,000569
+00057001,Ready to Eat Chicken,000570
+00057002,Ready to Eat Cooked Meat,000570
+00057003,Meat Snacking,000570
+00057004,Meat Substitutes,000570
+00057101,Fish & Seafood,000571
+00057201,Ready Meals,000572
+00057202,Pizza,000572
+00057203,Potato Products,000572
+00057204,Pasta Products,000572
+00057205,Bakery Products,000572
+00057301,Delicatessen Food,000573
+00057302,"Spreads, Dips & Dressings",000573
+00057303,Salads,000573
+00057304,Ready-to-Eat Salad,000573
+00057305,Fruit Snacks,000573
+00057306,Sandwiches & Snacks,000573
+00057307,Desserts,000573
+00057401,Juices,000574
+00066201,Fresh Beef,000662
+00066202,Fresh Lamb,000662
+00066203,Fresh Meat Goods specialties,000662
+00066204,"Fresh Ground Meat, various",000662
+00066205,Fresh Game,000662
+00066401,Fish,000664
+00066402,Seafood,000664
+00066701,Fresh Chicken,000667
+00066702,Fresh Turkey,000667
+00066703,Fresh Duck,000667
+00066704,Fresh Poultry Goods specialties,000667
+00066705,Fresh Ground Meat Poultry,000667
+00066801,Fresh Pork,000668
+00066802,Fresh Sausages,000668
+00066803,Gammon,000668
+00066804,Fresh Pork Goods specialties,000668
+00066805,Fresh Ground Meat Pork,000668
+00077501,Fish & Seafood,000775
+00077502,Chicken,000775
+00077503,Turkey,000775
+00077504,Pork,000775
+00077505,Beef,000775
+00077506,Lamb,000775
+00077507,Other Meat Goods,000775
+00077508,Ground Meat,000775
+00077509,Game,000775
+00077510,Meat Substitutes,000775
+00077601,Vegetables,000776
+00077602,Potato Products,000776
+00077603,Fruits,000776
+00077604,Juices,000776
+00077701,Bakery Products,000777
+00077702,Ice Cream,000777
+00077703,Desserts & Pastries,000777
+00077801,Ready Meals,000778
+00077802,Pizzas & Baguettes,000778
+00077803,Snacks & Pies,000778
+00077804,Breakfast,000778
+00082701,Cut Flowers,000827
+00082702,Indoor Plants,000827
+00082703,Balcony & Terrace Plants,000827
+00082704,Bedding Plants,000827
+00082705,Bulbs,000827
+00082706,"Bushes, Trees & Shrubs",000827
+00082707,Gifting & Events,000827
+00082708,Grow your own,000827
+00082709,Edibles,000827
+00082710,Accessories,000827
+00083801,Hard Vegetables,000838
+00083802,Peppers,000838
+00083803,Tomatoes,000838
+00083804,Brassicas,000838
+00083805,Root & Bulb Vegetables,000838
+00083806,Potatoes,000838
+00083807,Alliums,000838
+00083808,Mushrooms,000838
+00083809,Legumes,000838
+00083810,Squash,000838
+00083811,Courgettes,000838
+00083812,Asparagus,000838
+00083813,Fresh Herbs,000838
+00083814,Spices,000838
+00083816,Vegetables Others,000838
+00083817,Snacks & Convenient Vegetables,000838
+00085801,Apples,000858
+00085802,Pears,000858
+00085803,Stone Fruits,000858
+00085804,Berries,000858
+00085805,Grapes,000858
+00085806,Citrus,000858
+00085807,Exotic Fruits,000858
+00085808,Bananas,000858
+00085809,Dried Fruits,000858
+00085810,Melons,000858
+00085811,Mangos,000858
+00085812,Avocados,000858
+00085814,Fruits Others,000858
+00085815,Snacks & Convenient Fruits,000858
+00088801,Lettuces,000888
+00088802,Salad Others,000888
+00094701,Canned Fruit,000947
+00094702,Canned Vegetables,000947
+00094703,Pickled Vegetables,000947
+00094704,Canned Mushrooms,000947
+00094705,Canned Dessert,000947
+00094706,Antipasti ambient,000947
+00094801,Ready Meals,000948
+00094802,Soups & Hot Pots,000948
+00094803,Packed Desserts,000948
+00094804,Instant Hot Snacks,000948
+00094805,"Instant Soups, Stocks, Packet Mix & dry",000948
+00094901,Long Life Meats,000949
+00095201,Ketchup & Mustard,000952
+00095202,Oil,000952
+00095203,Mayonnaise,000952
+00095204,Sauces & Pesto,000952
+00095205,Vinegar,000952
+00095206,Dressings & Marinades,000952
+00095207,Horseradish,000952
+00095401,Rice,000954
+00095402,Pasta & Noodles,000954
+00095403,Potato Products,000954
+00095404,Herbs & Spices,000954
+00095405,Wholefoods,000954
+00095406,"Dry Legumes, Pulses & Grains",000954
+00098201,Canned Fish,000982
+00098202,Canned Meats,000982
+00100501,Water,001005
+00100502,Flavoured Water,001005
+00107901,Sports & Energy Drinks,001079
+00107902,Vitamin Drinks,001079
+00107903,Ice Tea,001079
+00108001,Soft Drinks & Fruit Carbonates,001080
+00108002,Tonics & Mixers,001080
+00108101,Juices & Nectars,001081
+00108102,Dilutes,001081
+00114001,Chewing Gum,001140
+00114002,Sugar & Sugar Free Confectionary,001140
+00114003,Chewing Confectionary,001140
+00114004,Fruit Gum,001140
+00114005,Mints,001140
+00114101,Chocolate Bars,001141
+00114102,Single Bars,001141
+00114103,Soft Chocolates,001141
+00114104,Chocolate Others,001141
+00114201,Biscuits,001142
+00114202,Wafers,001142
+00114301,Christmas,001143
+00114302,Easter,001143
+00114303,Halloween,001143
+00114401,Savoury Biscuits & Crackers,001144
+00118601,Chips,001186
+00118602,Snacks,001186
+00118701,Nuts,001187
+00118702,Dried Fruits,001187
+00121201,Blank Media,001212
+00121202,Batteries & Rechargeables,001212
+00121203,Recorded Media,001212
+00121204,Battery Accessories,001212
+00122001,Visual,001220
+00122002,Audio,001220
+00122003,Cameras & Optical Equipment,001220
+00122004,PCs & Hardware,001220
+00122005,Software,001220
+00122006,Telecommunications,001220
+00122007,Accessories,001220
+00122401,Clocks & Timers,001224
+00122402,Alarm Clocks,001224
+00122403,Weather Stations,001224
+00131401,Underwear,001314
+00131402,Nightwear,001314
+00131403,Trousers,001314
+00131404,"Tops, Shirts & Jumpers",001314
+00131405,Jackets & Vests,001314
+00131406,Sports & Swim Wear,001314
+00131407,Socks,001314
+00131408,Accessories,001314
+00131409,Children's Textiles Sets,001314
+00131410,Costumes,001314
+00131411,"Skirts, Dresses & Jumpsuits",001314
+00131501,Underwear,001315
+00131502,Nightwear,001315
+00131503,Trousers,001315
+00131504,Shirts & Jumpers,001315
+00131505,Jackets & Vests,001315
+00131506,Sports & Swim Wear,001315
+00131507,Socks,001315
+00131508,Shirts,001315
+00131509,Accessories,001315
+00131510,Men's Textiles Sets,001315
+00131601,Underwear,001316
+00131602,Nightwear,001316
+00131603,Trousers,001316
+00131604,"Tops, Shirts & Jumpers",001316
+00131605,Jackets & Vests,001316
+00131606,Sports & Swim Wear,001316
+00131607,Socks & Hosiery,001316
+00131608,Blouses,001316
+00131609,Accessories,001316
+00131610,Ladies Textiles Sets,001316
+00131611,"Skirts, Dresses & Jumpsuits",001316
+00131701,Underwear,001317
+00131702,Trousers,001317
+00131703,Shirts & Jumpers,001317
+00131704,Jackets & Vests,001317
+00131705,Swimwear,001317
+00131706,Socks,001317
+00131707,Work Clothes,001317
+00131708,Accessories,001317
+00131709,Unisex,001317
+00132101,Watches,001321
+00132102,Jewellery,001321
+00132301,Purses & Wallets,001323
+00132302,Belts,001323
+00132303,Umbrellas,001323
+00132304,Cases & Bags,001323
+00132305,Accessories,001323
+00133601,Ladies Shoes,001336
+00133602,Men´s Shoes,001336
+00133603,Children´s Shoes,001336
+00133604,Work Shoes,001336
+00133605,Unisex Shoes,001336
+00133606,Sport Shoes,001336
+00133607,Accessories,001336
+00133608,Home Slippers,001336
+00139101,Eyewear,001391
+00140701,Hair Care & Accessories,001407
+00140702,Skin Care,001407
+00140703,Sun Care,001407
+00140704,Men´s Cosmetics,001407
+00140705,Women´s Cosmetics,001407
+00140706,Nail & Beauty Accessories,001407
+00140801,"Shower, Bath & Soap",001408
+00140802,Deodorants,001408
+00140803,Oral Care,001408
+00140804,Shaving & Hair Removal,001408
+00140805,Feminine Hygiene,001408
+00140806,Adult Incontinence,001408
+00140901,Formula,001409
+00140902,Food wet,001409
+00140903,Food dry,001409
+00140904,Baby care,001409
+00140905,Accessories,001409
+00140906,Snacks & Drinks,001409
+00140907,Nappies,001409
+00140908,Baby Gear,001409
+00141301,Topical Medicine,001413
+00141302,Wound Care & Home Medicine Kit,001413
+00141303,Oral Medicine,001413
+00141304,Nutritional Supplements,001413
+00141305,Mobility & Auxiliaries,001413
+00141306,Sports Nutrition,001413
+00151801,Bed Linen,001518
+00151802,Tablecloths & Accessories,001518
+00151803,Curtains & Curtain Accessories,001518
+00151804,Bedding,001518
+00151805,Towels,001518
+00151806,Kitchen Textiles,001518
+00151807,Floor Coverings & Mats,001518
+00151808,Cushions & Throws,001518
+00151809,Blankets,001518
+00151901,Kitchen Furniture,001519
+00151902,Dining Furniture,001519
+00151903,Bedroom Furniture,001519
+00151904,Entertainment Furniture,001519
+00151905,Office Furniture,001519
+00151906,Bathroom Furniture,001519
+00151907,Children's Furniture,001519
+00151908,Wardrobe & Hallway,001519
+00151909,Living Room Furniture,001519
+00152201,Power Tools,001522
+00152202,Power Tool Accessories,001522
+00152203,Tools,001522
+00152204,Hardware & Repair Accessories,001522
+00152205,Ladders & Scaffold,001522
+00152206,Paint,001522
+00152207,Painting Accessories,001522
+00152208,Torches & Work Lights,001522
+00152209,Electrical,001522
+00152210,Plumbing & HVAC,001522
+00152211,Storage Systems,001522
+00152212,Security Products,001522
+00152213,Castors & Transportation Aids,001522
+00152214,Other Workshop Supplies,001522
+00152501,Candles & Aromatherapy,001525
+00152502,Home Storage,001525
+00152503,Cooking & Kitchen Accessories,001525
+00152504,Tableware,001525
+00152505,Bath Accessories,001525
+00152506,Baby Items,001525
+00152507,Cleaning & Laundry Accessories,001525
+00152508,Household Accessories,001525
+00152801,Packing & Accessories,001528
+00152802,Pens & Painting Products,001528
+00152803,Filing & Office Storage,001528
+00152804,Stationery,001528
+00152805,Adhesive,001528
+00152806,"Gift Wrap, Ribbons, Packing & Cards",001528
+00152807,Office Supplies,001528
+00152808,Craft Supplies,001528
+00152809,Craft & Haberdashery (Sewing Supplies),001528
+00152901,Christmas & New Years Eve Decorations,001529
+00152902,Easter Decorations,001529
+00152903,Spring & Sommer Decorations,001529
+00152904,"Frames, Prints, Photos & Mirrors",001529
+00152905,Other Holiday & Party Decorations,001529
+00152906,Silk Plants & Flowers,001529
+00152907,Autumn & Winter Decorations,001529
+00153101,Garden Furniture,001531
+00153102,Fertilizers & Plant Care,001531
+00153103,Power-operated Appliances,001531
+00153104,Garden Tools,001531
+00153105,Insecticides & Pesticides,001531
+00153106,Pots & Planters,001531
+00153107,Hoses & Watering,001531
+00153108,Garden Accessories,001531
+00153109,Potting Mix,001531
+00153110,Garden Decorations,001531
+00153501,Electrical Household Appliances,001535
+00153502,Electrical Kitchen Appliances,001535
+00153503,Electrical Personal Care Appliances,001535
+00153504,Large Electrical Appliances (White Goods,001535
+00153505,Medical Household Appliances,001535
+00159201,Outdoor Lighting,001592
+00159202,Light Bulbs,001592
+00159203,Indoor Lighting,001592
+00160601,Laundry Detergents,001606
+00160602,Laundry Aids,001606
+00160603,Dishwashing Detergents,001606
+00160604,Cleaners,001606
+00160605,Insecticides,001606
+00160606,Air fresheners,001606
+00160607,Toilet cleaners & fresheners,001606
+00160608,Dishwasher cleaners,001606
+00160609,Automotive Care,001606
+00161001,Toilet Paper,001610
+00161002,Kitchen Towels,001610
+00161003,Facial Tissues,001610
+00161004,Napkins & Tableware,001610
+00161101,Kitchen Wraps & Bags,001611
+00161102,Carrier Bags,001611
+00161103,"Cleaning Cloths, Sponges & Gloves",001611
+00161104,Cleaning Systems,001611
+00163901,Dog Accessories,001639
+00163902,Cat Accessories,001639
+00163903,Bird Accessories,001639
+00163904,Pet Textiles,001639
+00163905,Pet Accessories,001639
+00163907,Equestrian Accessories,001639
+00166101,Store Supplies,001661
+00168501,Dog Food,001685
+00168502,Cat Food,001685
+00168503,Bird Food,001685
+00168504,Chilled Pet Foods,001685
+00168505,Fish Food,001685
+00168506,Food other animals,001685
+00172601,Rockets,001726
+00172602,Ground Fireworks,001726
+00172603,Fireworks assorted,001726
+00172604,Sparklers & Indoor Firework,001726
+00173001,Suitcases,001730
+00173002,Bags,001730
+00173003,Backpacks,001730
+00173004,Baskets,001730
+00173005,Accessories,001730
+00173201,Toy Figures,001732
+00173202,Vehicles,001732
+00173203,"Dolls, Accessories & House",001732
+00173204,Educational,001732
+00173205,"Games, Puzzles & Creativity Toys",001732
+00173206,Pool & Water Toys,001732
+00173207,Plush,001732
+00173208,Outdoor Play,001732
+00173209,Electronic Toys,001732
+00173210,Infants & Preschool,001732
+00173211,Toy Furniture,001732
+00173212,Musical Instruments & Accessories,001732
+00173213,Building Blocks & Construction Sets,001732
+00173214,Wooden Toys,001732
+00173301,Car Accessories,001733
+00173302,Bike & Accessories,001733
+00173303,Motorcycle Accessories,001733
+00173304,Other Vehicles & E-Mobility,001733
+00173401,Sporting Goods indoor,001734
+00173402,Camping & Outdoor,001734
+00173403,Leisure Activities,001734
+00173404,BBQ & Accessories,001734
+00173405,Sporting Goods outdoor,001734
+00173701,Non-Fiction Books & Guides,001737
+00173702,Children's Books,001737
+00173703,"Fiction Books, Adult Books & Gift Books",001737
+00173704,Education,001737
+00173705,Calendar,001737
+00173706,Young Reader's Books,001737
+00173707,"Drawing, Colouring & Activity Books",001737
+00175901,Cigarettes,001759
+00175902,Tobacco,001759
+00175903,Accessories,001759
+00176501,Newspapers,001765
+00176502,Magazines,001765
+00186301,ALDI-Giftcards,001863
+00186302,External Giftcards,001863
+00186304,Tickets,001863
+00186601,Draw Based Games,001866
+00186602,Fast Pay Cards,001866
+00186603,Scratchcards,001866
+00189301,ALDI Travel,001893
+00189303,ALDI Talk,001893
+00189305,ALDI Life,001893
+00189306,ALDI Energy,001893

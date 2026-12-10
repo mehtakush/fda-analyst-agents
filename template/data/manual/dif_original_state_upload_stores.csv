@@ -1,0 +1,610 @@
+region,store,state,suburb
+GR01,G382,NSW,Parkes
+GR01,G383,NSW,Katoomba
+GR01,G384,NSW,Quakers Hill
+GR01,G385,NSW,Blacktown
+GR01,G386,NSW,Arndell Park
+GR01,G387,NSW,Penrith Plaza
+GR01,G388,NSW,Wallsend
+GR01,G389,NSW,Kellyville
+GR01,G390,NSW,Umina Beach
+GR01,G391,NSW,Bathurst
+GR01,G392,NSW,Cessnock
+GR01,G393,NSW,Winston Hills
+GR01,G394,NSW,Port Macquarie
+GR01,G395,NSW,Orange
+GR01,G396,NSW,Mt Hutton
+GR01,G397,NSW,Kempsey
+GR01,G398,NSW,St Marys
+GR01,G400,NSW,Stanhope Gardens
+GR01,G401,NSW,Hamilton
+GR01,G402,NSW,Kotara
+GR01,G403,NSW,Lithgow
+GR01,G404,NSW,Richmond
+GR01,G405,NSW,Wyoming
+GR01,G406,NSW,Mount Druitt
+GR01,G408,NSW,Emu Plains
+GR01,G409,NSW,Baulkham Hills
+GR01,G410,NSW,Mayfield
+GR01,G411,NSW,Singleton
+GR01,G412,NSW,Castle Hill
+GR01,G413,NSW,Dubbo
+GR01,G414,NSW,Penrith
+GR01,G415,NSW,Gunnedah
+GR01,G416,NSW,Blue Haven
+GR01,G417,NSW,Dural
+GR01,G418,NSW,Rouse Hill
+GR01,G419,NSW,Fletcher
+GR01,G420,NSW,Tuggerah
+GR01,G421,NSW,Bateau Bay
+GR01,G422,NSW,Seven Hills
+GR01,G423,NSW,North Rocks
+GR01,G424,NSW,Forster
+GR01,G425,NSW,East Maitland
+GR01,G426,NSW,Erina
+GR01,G427,NSW,Lake Haven
+GR01,G428,NSW,North Richmond
+GR01,G429,NSW,Rutherford
+GR01,G430,NSW,Marsden Park
+GR01,G431,NSW,Wyong
+GR01,G432,NSW,Green Point
+GR01,G433,NSW,Raymond Terrace
+GR01,G434,NSW,Point Clare
+GR01,G435,NSW,Belmont
+GR01,G436,NSW,Mudgee
+GR01,G438,NSW,Cardiff
+GR01,G439,NSW,Cowra
+GR01,G440,NSW,Muswellbrook
+GR01,G441,NSW,Charlestown
+GR01,G442,NSW,McGraths Hill
+GR01,G443,NSW,Erskine Park
+GR01,G444,NSW,Newcastle CBD
+GR01,G445,NSW,Maitland
+GR01,G446,NSW,Edgeworth
+GR01,G447,NSW,Toronto
+GR01,G448,NSW,Taree
+GR01,G449,NSW,North Kellyville
+GR01,G450,NSW,Toukley
+GR01,G451,NSW,Kurri Kurri
+GR01,G452,NSW,Glenmore Park
+GR01,G453,NSW,Cranebrook
+GR01,G454,NSW,Warners Bay
+GR01,G584,NSW,Tamworth NSW
+GR01,G591,NSW,Salamander Bay
+GR01,G592,NSW,Box Hill
+GR01,G593,NSW,North Rothbury
+GR02,G220,VIC,Roxburgh Park
+GR02,G221,VIC,Burnside
+GR02,G222,VIC,Sunbury
+GR02,G223,VIC,Melton
+GR02,G224,VIC,Moonee Ponds
+GR02,G225,VIC,Highton
+GR02,G226,VIC,Preston Market
+GR02,G227,VIC,Woodgrove
+GR02,G228,VIC,Craigieburn
+GR02,G229,VIC,Maribyrnong
+GR02,G230,VIC,West Footscray
+GR02,G231,VIC,Belmont
+GR02,G232,VIC,Bacchus Marsh
+GR02,G233,VIC,Warrnambool
+GR02,G234,VIC,Airport West
+GR02,G235,VIC,Werribee
+GR02,G236,VIC,Altona Meadows
+GR02,G237,VIC,Altona Gate
+GR02,G238,VIC,Altona North
+GR02,G239,VIC,Wallan
+GR02,G240,VIC,Keilor Downs
+GR02,G241,VIC,Kangaroo Flat
+GR02,G242,VIC,Epsom
+GR02,G243,VIC,Wodonga
+GR02,G244,VIC,Wendouree
+GR02,G245,VIC,Kilmore
+GR02,G246,VIC,Tarneit
+GR02,G247,VIC,White Box Rise
+GR02,G248,VIC,Shepparton
+GR02,G249,NSW,Lavington
+GR02,G250,VIC,Warrnambool East
+GR02,G251,VIC,Ballarat
+GR02,G252,VIC,Leopold
+GR02,G253,VIC,Werribee Plaza
+GR02,G254,VIC,Aurora
+GR02,G255,VIC,Campbellfield
+GR02,G256,VIC,Bell Park
+GR02,G257,VIC,Colac
+GR02,G258,VIC,Tarneit Central
+GR02,G259,VIC,Northcote
+GR02,G260,VIC,Hamilton
+GR02,G261,VIC,Swan Hill
+GR02,G262,VIC,Corio
+GR02,G263,VIC,Newcomb
+GR02,G264,VIC,Gladstone Park
+GR02,G265,VIC,Horsham
+GR02,G266,VIC,Torquay
+GR02,G267,VIC,Sebastopol
+GR02,G268,VIC,Ararat
+GR02,G269,VIC,Plenty Valley
+GR02,G271,VIC,Epping
+GR02,G272,VIC,Benalla
+GR02,G273,VIC,Coburg North
+GR02,G274,VIC,Ocean Grove
+GR02,G275,VIC,Brunswick
+GR02,G276,VIC,Wangaratta
+GR02,G278,VIC,Alfredton
+GR02,G279,VIC,Sunshine
+GR02,G280,VIC,Maryborough
+GR02,G281,VIC,Caroline Springs
+GR02,G282,VIC,Epping Plaza
+GR02,G283,VIC,Strathdale
+GR02,G284,VIC,Fitzroy
+GR02,G285,NSW,Albury
+GR02,G286,VIC,Brimbank
+GR02,G287,VIC,Gisborne
+GR02,G288,VIC,Wyndham Vale
+GR02,G289,VIC,Abbotsford
+GR02,G290,VIC,Echuca
+GR02,G291,VIC,Portland
+GR02,G292,VIC,Keilor East
+GR02,G293,VIC,South Melbourne
+GR02,G294,VIC,Mooroopna
+GR02,G295,VIC,Grovedale
+GR02,G296,VIC,Seymour
+GR02,G297,VIC,Drysdale
+GR02,G298,VIC,Geelong West
+GR02,G299,VIC,Sanctuary Lakes
+GR02,G300,VIC,Eaglehawk
+GR02,G301,VIC,Taylors Lakes
+GR02,G582,VIC,Warralily (Armstrong Creek)
+GR02,G585,VIC,Broadmeadows
+GR02,G590,VIC,Tarneit Riverdale
+GR02,G616,VIC,Yarrawonga
+GR02,G619,VIC,Craigieburn - The Base
+GR02,G627,VIC,Truganina
+GR03,G096,QLD,Torrington
+GR03,G097,QLD,Salisbury
+GR03,G098,QLD,Labrador
+GR03,G099,QLD,Slacks Creek
+GR03,G100,QLD,Dalby
+GR03,G101,QLD,Oxley
+GR03,G102,QLD,Carindale
+GR03,G103,QLD,Hope Island
+GR03,G104,QLD,Victoria Point
+GR03,G105,NSW,Tweed Heads South
+GR03,G106,QLD,Pimpama
+GR03,G107,QLD,Booval
+GR03,G108,QLD,Forest Lake
+GR03,G109,QLD,Helensvale
+GR03,G110,QLD,Highfields
+GR03,G111,QLD,Kearneys Spring
+GR03,G112,QLD,Yamanto
+GR03,G113,NSW,Grafton
+GR03,G114,NSW,Tweed Mall
+GR03,G115,NSW,Ballina
+GR03,G116,QLD,Loganholme
+GR03,G117,QLD,Mermaid Waters
+GR03,G118,NSW,Coffs Harbour
+GR03,G119,QLD,Southport
+GR03,G120,QLD,Nerang
+GR03,G122,QLD,Tingalpa
+GR03,G123,QLD,Browns Plains
+GR03,G124,QLD,Springwood
+GR03,G125,QLD,Riverlink
+GR03,G126,QLD,Warwick
+GR03,G127,QLD,Marsden
+GR03,G128,QLD,Beenleigh
+GR03,G129,NSW,Lismore
+GR03,G130,QLD,Mudgeeraba
+GR03,G131,QLD,Gatton
+GR03,G132,QLD,Sunnybank Hills
+GR03,G133,QLD,Beaudesert
+GR03,G134,NSW,Casino
+GR03,G135,QLD,Springfield Lakes
+GR03,G136,QLD,Underwood
+GR03,G137,QLD,Alexandra Hills
+GR03,G138,QLD,Runaway Bay
+GR03,G139,QLD,Upper Coomera
+GR03,G140,NSW,Byron Bay
+GR03,G142,QLD,Redbank Plaza
+GR03,G143,QLD,Bethania
+GR03,G144,QLD,Oxenford
+GR03,G145,NSW,Toormina
+GR03,G146,QLD,Harlaxton
+GR03,G147,QLD,Varsity Lakes
+GR03,G148,QLD,Burleigh Heads
+GR03,G149,QLD,Garden City
+GR03,G150,QLD,Mt Gravatt East
+GR03,G151,QLD,Acacia Ridge
+GR03,G152,QLD,Stanthorpe
+GR03,G153,NSW,Goonellabah
+GR03,G154,QLD,Miami
+GR03,G155,QLD,Molendinar
+GR03,G156,QLD,Drewvale
+GR03,G157,QLD,Redbank Plains
+GR03,G158,QLD,Elanora
+GR03,G159,NSW,Armidale
+GR03,G160,QLD,Inala
+GR03,G161,QLD,Brassall
+GR03,G580,QLD,Plainland
+GR03,G581,NSW,Moonee Beach
+GR03,G634,QLD,Flagstone
+GR03,G638,QLD,Robina
+GR03,G640,QLD,Capalaba
+GR03,G642,QLD,Ormeau
+GR04,G455,NSW,Bankstown Airport
+GR04,G456,NSW,Marrickville
+GR04,G457,NSW,Blair Athol
+GR04,G458,NSW,Miranda Westfield
+GR04,G459,NSW,Fairfield West
+GR04,G460,NSW,Villawood
+GR04,G461,NSW,North Strathfield
+GR04,G462,NSW,Nowra
+GR04,G463,NSW,Batemans Bay
+GR04,G464,NSW,Bonnyrigg
+GR04,G465,NSW,Queanbeyan
+GR04,G466,ACT,Kippax
+GR04,G467,NSW,Edgecliff
+GR04,G468,NSW,Wollongong
+GR04,G469,NSW,Shellharbour
+GR04,G471,NSW,Fairy Meadow
+GR04,G472,ACT,Tuggeranong
+GR04,G473,ACT,Conder
+GR04,G474,NSW,Mount Annan
+GR04,G475,NSW,Bankstown Central
+GR04,G476,NSW,Minto
+GR04,G477,NSW,Leichhardt
+GR04,G478,NSW,Ulladulla
+GR04,G479,NSW,Dapto
+GR04,G480,NSW,Bowral
+GR04,G482,ACT,Macquarie
+GR04,G483,ACT,Canberra Centre
+GR04,G484,NSW,Maroubra
+GR04,G485,NSW,Menai
+GR04,G486,NSW,Young
+GR04,G487,NSW,Canterbury
+GR04,G488,ACT,Weston
+GR04,G489,NSW,Goulburn
+GR04,G490,NSW,Hurstville
+GR04,G491,NSW,Liverpool
+GR04,G492,NSW,Ambarvale
+GR04,G493,NSW,Glenfield Park
+GR04,G494,NSW,Macquarie Fields
+GR04,G495,NSW,Cooma
+GR04,G496,NSW,Mittagong
+GR04,G497,NSW,Lakemba
+GR04,G498,NSW,Yass
+GR04,G499,NSW,Tahmoor
+GR04,G500,NSW,Carnes Hill
+GR04,G501,NSW,Albion Park Rail
+GR04,G502,ACT,Belconnen
+GR04,G503,NSW,Wagga CBD
+GR04,G504,NSW,Engadine
+GR04,G505,NSW,Miranda Central
+GR04,G506,NSW,Waterloo
+GR04,G507,NSW,Kogarah
+GR04,G508,ACT,Chisholm
+GR04,G509,NSW,Warrawong
+GR04,G510,NSW,Chullora
+GR04,G511,NSW,Bass Hill
+GR04,G512,NSW,Bondi Junction
+GR04,G513,NSW,Ashfield
+GR04,G514,NSW,Liverpool Central
+GR04,G515,NSW,Rockdale
+GR04,G516,NSW,Drummoyne
+GR04,G517,NSW,Campbelltown
+GR04,G518,NSW,Broadway
+GR04,G519,NSW,Miller
+GR04,G520,NSW,Lidcombe
+GR04,G521,NSW,Eastgardens
+GR04,G522,NSW,Leeton
+GR04,G523,NSW,Edmondson Park
+GR04,G524,NSW,Vincentia
+GR04,G525,NSW,Darlinghurst
+GR04,G526,ACT,Casey
+GR04,G527,NSW,Warilla
+GR04,G528,ACT,Majura Park
+GR04,G529,NSW,Fairfield Forum
+GR04,G530,NSW,Casula
+GR04,G531,NSW,Griffith
+GR04,G532,NSW,Galston
+GR04,G533,NSW,Mt Kuring-gai
+GR04,G534,NSW,Hornsby
+GR04,G535,NSW,Westleigh
+GR04,G536,NSW,Thornleigh
+GR04,G537,NSW,Wentworthville
+GR04,G538,NSW,Merrylands
+GR04,G539,NSW,Guildford
+GR04,G540,NSW,Balgowlah
+GR04,G541,NSW,Rydalmere
+GR04,G543,NSW,Rhodes
+GR04,G544,NSW,Macquarie Park
+GR04,G545,NSW,Top Ryde
+GR04,G546,NSW,Gladesville
+GR04,G547,NSW,Chatswood
+GR04,G548,NSW,North Sydney
+GR04,G550,NSW,Hillsdale
+GR04,G551,NSW,Brookvale
+GR04,G552,NSW,Wetherill Park
+GR04,G553,NSW,Frenchs Forest
+GR04,G554,NSW,Belrose
+GR04,G555,NSW,Dee Why
+GR04,G556,NSW,Warriewood
+GR04,G557,NSW,Mona Vale
+GR04,G558,NSW,Mosman
+GR04,G559,NSW,Macarthur
+GR04,G560,NSW,Riverwood
+GR04,G561,NSW,Narellan
+GR04,G562,NSW,Kirrawee
+GR04,G563,NSW,Wolli Creek
+GR04,G564,NSW,Chatswood Place
+GR04,G565,NSW,Merimbula
+GR04,G566,NSW,Emerald Hills
+GR04,G567,NSW,Corrimal
+GR04,G568,NSW,Moss Vale
+GR04,G569,NSW,Hoxton Park
+GR04,G570,NSW,Roselands
+GR04,G571,ACT,Amaroo
+GR04,G572,NSW,Carlton
+GR04,G573,NSW,Lane Cove
+GR04,G574,NSW,Jerrabomberra
+GR04,G575,NSW,Auburn Central
+GR04,G576,NSW,Narooma
+GR04,G577,NSW,Eastlakes Grand
+GR04,G578,NSW,Bomaderry
+GR04,G579,NSW,Gregory Hills
+GR04,G654,NSW,Oxley Ridge
+GR04,G656,ACT,Wright
+GR04,G659,NSW,Rosebery
+GR04,G660,NSW,Parramatta
+GR04,G661,NSW,Newtown
+GR04,G662,ACT,Gungahlin
+GR04,G666,NSW,Woolooware
+GR04,G777,NSW,Burwood
+GR05,G302,VIC,Heidelberg West
+GR05,G303,VIC,Chirnside Park
+GR05,G304,VIC,Eden Rise
+GR05,G305,VIC,Bundoora
+GR05,G306,VIC,Mordialloc
+GR05,G307,VIC,Beaconsfield
+GR05,G308,VIC,Ferntree Gully
+GR05,G309,VIC,Brandon Park
+GR05,G310,VIC,Hampton Park
+GR05,G311,VIC,Greensborough
+GR05,G312,VIC,Preston South
+GR05,G314,VIC,Burwood East
+GR05,G315,VIC,Carnegie
+GR05,G316,VIC,Box Hill South
+GR05,G317,VIC,Lyndhurst
+GR05,G318,VIC,Moorabbin
+GR05,G319,VIC,Prahran
+GR05,G320,VIC,The Pines
+GR05,G321,VIC,Ringwood
+GR05,G322,VIC,Bentleigh
+GR05,G323,VIC,Springvale South
+GR05,G324,VIC,Fountain Gate
+GR05,G325,VIC,Carrum Downs
+GR05,G326,VIC,Wonthaggi
+GR05,G327,VIC,Forest Hill
+GR05,G328,VIC,Carrum
+GR05,G329,VIC,Rosebud
+GR05,G330,VIC,Melbourne CBD
+GR05,G331,VIC,Lilydale
+GR05,G332,VIC,Bairnsdale
+GR05,G333,VIC,Traralgon
+GR05,G334,VIC,Endeavour Hills
+GR05,G336,VIC,Bayswater
+GR05,G337,VIC,Somerville
+GR05,G338,VIC,Cranbourne
+GR05,G339,VIC,Lower Templestowe
+GR05,G340,VIC,St Kilda
+GR05,G341,VIC,Vermont South
+GR05,G342,VIC,Cheltenham
+GR05,G344,VIC,Warringal
+GR05,G345,VIC,Hastings
+GR05,G346,VIC,Warragul
+GR05,G347,VIC,Leongatha
+GR05,G348,VIC,Moe
+GR05,G349,VIC,Monbulk
+GR05,G350,VIC,Northland
+GR05,G351,VIC,Pakenham
+GR05,G353,VIC,Sale
+GR05,G355,VIC,Dandenong Plaza
+GR05,G356,VIC,Reservoir
+GR05,G357,VIC,Southland
+GR05,G358,VIC,Mentone
+GR05,G359,VIC,Cowes
+GR05,G360,VIC,Cranbourne East
+GR05,G361,VIC,Eltham
+GR05,G362,VIC,Lakes Entrance
+GR05,G363,VIC,Kilsyth
+GR05,G364,VIC,Scoresby
+GR05,G365,VIC,Rowville
+GR05,G366,VIC,Frankston
+GR05,G367,VIC,Balwyn North
+GR05,G368,VIC,Dromana
+GR05,G369,VIC,Casey Central
+GR05,G370,VIC,Mornington Peninsula
+GR05,G371,VIC,Springvale
+GR05,G372,VIC,Healesville
+GR05,G373,VIC,Seville
+GR05,G374,VIC,Camberwell
+GR05,G375,VIC,Glen Waverley
+GR05,G376,VIC,Lower Plenty
+GR05,G377,VIC,Doncaster East
+GR05,G378,VIC,Croydon
+GR05,G379,VIC,Keysborough
+GR05,G380,VIC,Clyde North
+GR05,G381,VIC,Karingal
+GR05,G583,VIC,Waverley Gardens
+GR05,G589,VIC,West Melbourne
+GR05,G669,VIC,Wantirna South
+GR05,G670,VIC,Chadstone
+GR05,G673,VIC,Blackburn
+GR05,G674,VIC,Morwell
+GR05,G675,VIC,Caulfield South.
+GR05,G676,VIC,Clyde North
+GR05,G680,VIC,Keysborough
+GR05,G683,VIC,Mornington
+GR05,G686,VIC,Malvern East
+GR06,G162,QLD,Chermside
+GR06,G163,QLD,Bundaberg
+GR06,G164,QLD,Bargara
+GR06,G165,QLD,Burpengary
+GR06,G166,QLD,North Lakes (Westfield)
+GR06,G167,QLD,Urangan
+GR06,G168,QLD,Gladstone
+GR06,G169,QLD,Strathpine
+GR06,G170,QLD,Caboolture
+GR06,G171,QLD,Maroochydore - Sunshine Cove
+GR06,G172,QLD,Coorparoo
+GR06,G173,QLD,Gympie
+GR06,G174,QLD,Bald Hills
+GR06,G175,QLD,The Gap
+GR06,G176,QLD,North Lakes
+GR06,G177,QLD,Fairfield
+GR06,G178,QLD,Allenstown
+GR06,G179,QLD,Birtinya
+GR06,G180,QLD,Indooroopilly
+GR06,G181,QLD,Avoca
+GR06,G182,QLD,Lutwyche
+GR06,G184,QLD,Morayfield
+GR06,G185,QLD,Hervey Bay
+GR06,G186,QLD,Kippa-Ring
+GR06,G187,QLD,Maryborough
+GR06,G188,QLD,Bribie Island
+GR06,G189,QLD,Noosaville
+GR06,G190,QLD,Albany Creek
+GR06,G191,QLD,Caloundra
+GR06,G192,QLD,Kallangur
+GR06,G193,QLD,Kingaroy
+GR06,G194,QLD,Ashgrove
+GR06,G195,QLD,Mt Ommaney
+GR06,G196,QLD,Beerwah
+GR06,G197,QLD,Deception Bay
+GR06,G198,QLD,Maroochydore
+GR06,G199,QLD,Kepnock
+GR06,G200,QLD,Keperra
+GR06,G201,QLD,Kelvin Grove
+GR06,G202,QLD,Stafford
+GR06,G203,QLD,Stones Corner
+GR06,G204,QLD,Taigum
+GR06,G205,QLD,Brightwater
+GR06,G206,QLD,Aspley
+GR06,G207,QLD,Sandgate
+GR06,G208,QLD,Fortitude Valley
+GR06,G209,QLD,Nambour
+GR06,G210,QLD,Darra
+GR06,G211,QLD,Arana Hills
+GR06,G212,QLD,Cannon Hill
+GR06,G213,QLD,Kawana
+GR06,G214,QLD,Kenmore
+GR06,G215,QLD,West End
+GR06,G216,QLD,Meridan Plains
+GR06,G217,QLD,Warner
+GR06,G218,QLD,Clontarf
+GR06,G219,QLD,Morayfield Supercentre
+GR06,G692,QLD,Park Avenue
+GR06,G694,QLD,Eli Waters
+GR06,G697,QLD,Andergrove
+GR06,G699,QLD,Mackay
+GR06,G700,QLD,Thuringowa
+GR06,G704,QLD,Burdell
+GR07,G001,SA,Seaford Heights
+GR07,G002,SA,Parafield Gardens
+GR07,G003,SA,Hallett Cove
+GR07,G004,SA,Woodcroft
+GR07,G005,SA,Mt Barker
+GR07,G006,SA,St Agnes
+GR07,G007,SA,Noarlunga
+GR07,G008,SA,Modbury
+GR07,G009,SA,Kilburn
+GR07,G010,SA,Blakeview
+GR07,G011,SA,Berri
+GR07,G012,SA,Gilles Plains
+GR07,G013,SA,Oaklands Park
+GR07,G014,SA,Smithfield
+GR07,G015,SA,West Lakes
+GR07,G016,SA,Evanston
+GR07,G017,SA,Golden Grove
+GR07,G018,SA,Morphett Vale
+GR07,G019,SA,Hawthorn
+GR07,G020,SA,Adelaide Airport
+GR07,G021,SA,Ingle Farm
+GR07,G022,SA,Aldinga
+GR07,G023,SA,Kensington Park
+GR07,G024,SA,Victor Harbor
+GR07,G025,SA,Nuriootpa
+GR07,G026,SA,Murray Bridge
+GR07,G027,SA,Port Pirie
+GR07,G028,SA,Kilkenny
+GR07,G029,SA,Kadina
+GR07,G030,VIC,Mildura
+GR07,G031,SA,Newton
+GR07,G032,SA,Port Adelaide
+GR07,G033,SA,Mt Gambier
+GR07,G034,SA,Salisbury
+GR07,G035,SA,Blackwood
+GR07,G036,SA,Clovelly Park
+GR07,G037,SA,Norwood
+GR07,G038,SA,Plympton
+GR07,G039,SA,Whyalla
+GR07,G040,SA,Mawson Lakes
+GR07,G041,SA,Stirling
+GR07,G042,SA,Glenelg North
+GR07,G043,SA,Glenunga
+GR07,G044,SA,Findon
+GR07,G045,SA,Prospect
+GR07,G046,SA,Glynde
+GR07,G710,SA,Gawler
+GR07,G711,SA,Munno Para West
+GR08,G047,WA,Belmont
+GR08,G048,WA,Joondalup
+GR08,G049,WA,Mirrabooka
+GR08,G050,WA,Kwinana
+GR08,G051,WA,Halls Head
+GR08,G052,WA,Australind
+GR08,G053,WA,Harrisdale
+GR08,G054,WA,Rockingham
+GR08,G055,WA,Camillo
+GR08,G056,WA,Southern River
+GR08,G057,WA,South Lake
+GR08,G058,WA,Mandurah
+GR08,G059,WA,Butler
+GR08,G060,WA,Mundaring
+GR08,G061,WA,Armadale
+GR08,G062,WA,Wattle Grove
+GR08,G063,WA,Cannington
+GR08,G064,WA,Waikiki
+GR08,G065,WA,Ellenbrook
+GR08,G066,WA,Morley
+GR08,G067,WA,Secret Harbour
+GR08,G068,WA,Cockburn Gateway
+GR08,G069,WA,Lakelands
+GR08,G070,WA,Spearwood
+GR08,G071,WA,South Fremantle
+GR08,G072,WA,Banksia Grove
+GR08,G073,WA,Bunbury
+GR08,G074,WA,Northam
+GR08,G075,WA,Yokine
+GR08,G076,WA,Currambine
+GR08,G077,WA,Busselton
+GR08,G078,WA,Kalamunda
+GR08,G079,WA,Kardinya
+GR08,G080,WA,Beeliar
+GR08,G081,WA,Wanneroo
+GR08,G082,WA,Byford
+GR08,G083,WA,Geraldton
+GR08,G084,WA,East Victoria Park
+GR08,G085,WA,Midland
+GR08,G086,WA,Forest Lakes
+GR08,G087,WA,Warwick
+GR08,G088,WA,Madeley
+GR08,G089,WA,Baldivis
+GR08,G090,WA,Innaloo
+GR08,G091,WA,Whitfords
+GR08,G092,WA,Karrinyup
+GR08,G093,WA,Beechboro
+GR08,G094,WA,Inglewood
+GR08,G095,WA,Yanchep
+GR08,G586,WA,Albany
+GR08,G587,WA,Clarkson
+GR08,G735,WA,Willetton
+GR08,G738,WA,Haynes

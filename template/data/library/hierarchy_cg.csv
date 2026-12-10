@@ -1,0 +1,94 @@
+cg_code,commodity_group,acg_code
+000101,Spirits,0001
+000102,Sparkling wine,0001
+000103,Wine,0001
+000104,Beer,0001
+000256,In-Store-Bakery,0002
+000257,Bakery & Cakes,0002
+000289,Bakery Items,0002
+000345,Coffee & Cocoa,0003
+000346,Tea,0003
+000353,Preserves & Spreads,0003
+000390,Cereals & Snacks,0003
+000450,Long Life Dairy & Alternatives,0004
+000451,Yogurts & Quark,0004
+000455,Eggs,0004
+000460,Margarine & Plant based Fats,0004
+000483,"Milk, Cream & Butter",0004
+000484,Cheese & Cheese Alternatives,0004
+000569,Chilled Processed Meat,0005
+000570,Chilled Meat Convenience & Meat Substitu,0005
+000571,Chilled Processed Fish,0005
+000572,Chilled Prepared Food,0005
+000573,Chilled Accompaniments,0005
+000574,Chilled Drinks,0005
+000662,Fresh Meat (without Pork & Poultry),0006
+000664,Fresh Fish,0006
+000667,Fresh Poultry,0006
+000668,Fresh Pork,0006
+000775,Frozen Meat & Fish,0007
+000776,Frozen Fruits & Vegetables,0007
+000777,Ice Cream & Desserts,0007
+000778,Frozen Ready Meals & Pizza,0007
+000827,Plants & Flowers,0008
+000838,Vegetables,0008
+000858,Fruits,0008
+000888,Salads,0008
+000947,Canned Food,0009
+000948,Convenience Food & Soups,0009
+000949,Long Life Meats,0009
+000952,"Dressings, Oils & Sauces",0009
+000954,Processed Foods,0009
+000982,Canned Meats & Fish,0009
+001005,Water,0010
+001079,Functional Drinks & Ice Tea,0010
+001080,Carbonates,0010
+001081,Juices & Dilutes,0010
+001140,Confectionary,0011
+001141,Chocolates,0011
+001142,Biscuits,0011
+001143,Seasonal Confectionary,0011
+001144,Savoury Crackers,0011
+001186,Chips & Snacks,0011
+001187,Nuts & Dried Fruits,0011
+001212,"Audio, Video & Batteries",0012
+001220,Consumer Electronics,0012
+001224,Clocks,0012
+001314,Children´s Textiles,0013
+001315,Men´s Textiles,0013
+001316,Ladies Textiles,0013
+001317,Sports & Activewear,0013
+001321,Watches & Jewellery,0013
+001323,Leather Goods & Umbrellas,0013
+001336,Shoes,0013
+001391,Eyewear,0013
+001407,Health & Beauty,0014
+001408,Personal Care,0014
+001409,Baby Products,0014
+001413,Pharmacy,0014
+001518,Household Textiles,0015
+001519,Furniture,0015
+001522,DIY,0015
+001525,Housewares,0015
+001528,"Stationery, Office Needs & Gift Wrap",0015
+001529,Decorations,0015
+001531,Gardening,0015
+001535,Household Appliances,0015
+001592,Lighting,0015
+001606,Detergents & Cleaners,0016
+001610,Paper Products,0016
+001611,Wraps & Cloths,0016
+001639,Pet Care,0016
+001661,Store Supplies,0016
+001685,Pet Food,0016
+001726,Fireworks,0017
+001730,Suitcases & Bags,0017
+001732,Toys,0017
+001733,"Car, Motorcycle & Bike",0017
+001734,"Sport, Camping & Leisure",0017
+001737,Books,0017
+001759,Tobacco Products,0017
+001765,Newspapers & Magazines,0017
+001863,"Giftcards, Vouchers, Tickets & Coupons",0018
+001866,Lottery,0018
+001893,ALDI Services,0018

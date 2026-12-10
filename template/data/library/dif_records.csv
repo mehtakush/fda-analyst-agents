@@ -1,0 +1,699 @@
+record_id,event,year,window_start,window_end,location_set,location_level,product_set,product_level
+R001,AFL Grand Final Day,2023,2023-09-27,2023-10-01,L001,state,P001,all
+R002,AFL Grand Final Day,2024,2024-09-25,2024-09-29,L001,state,P001,all
+R003,AFL Grand Final Day,2025,2025-09-24,2025-09-28,L001,state,P001,all
+R004,AFL Grand Final Day,2026,2026-09-23,2026-09-27,L001,state,P001,all
+R005,AFL Grand Final Day,2027,2027-09-22,2027-09-26,L001,state,P001,all
+R006,Adelaide Cup Day,2023,2023-03-13,2023-03-14,L002,state,P001,all
+R007,Adelaide Cup Day,2024,2024-03-11,2024-03-12,L002,state,P001,all
+R008,Adelaide Cup Day,2025,2025-03-10,2025-03-11,L002,state,P001,all
+R009,Adelaide Cup Day,2026,2026-03-09,2026-03-10,L002,state,P001,all
+R010,Adelaide Cup Day,2027,2027-03-08,2027-03-09,L002,state,P001,all
+R011,Anzac Day,2023,2023-04-24,2023-04-26,L003,national,P001,all
+R012,Anzac Day,2024,2024-04-24,2024-04-26,L003,national,P001,all
+R013,Anzac Day,2025,2025-04-24,2025-04-26,L003,national,P001,all
+R014,Anzac Day,2026,2026-04-24,2026-04-26,L003,national,P001,all
+R015,Anzac Day,2027,2027-04-24,2027-04-26,L003,national,P001,all
+R016,Australia Day,2023,2023-01-25,2023-01-27,L003,national,P001,all
+R017,Australia Day,2024,2024-01-25,2024-01-27,L003,national,P001,all
+R018,Australia Day,2025,2025-01-25,2025-01-27,L003,national,P001,all
+R019,Australia Day,2026,2026-01-25,2026-01-27,L003,national,P001,all
+R020,Australia Day,2027,2027-01-25,2027-01-27,L003,national,P001,all
+R021,Australia Day (observed),2025,2025-01-27,2025-01-28,L003,national,P001,all
+R022,Bathurst Races,2023,2023-10-06,2023-10-07,L004,store,P001,all
+R023,Bathurst Races,2024,2024-10-09,2024-10-11,L004,store,P001,all
+R024,Bathurst Races,2025,2025-10-08,2025-10-10,L004,store,P001,all
+R025,Bathurst Races,2026,2026-10-07,2026-10-09,L004,store,P001,all
+R026,Bathurst Races,2027,2027-10-06,2027-10-08,L004,store,P001,all
+R027,Berwick Show,2023,2023-02-25,2023-02-26,L005,store,P002,ACG
+R028,Berwick Show,2023,2023-02-25,2023-02-26,L005,store,P003,SCG
+R029,Berwick Show,2024,2024-02-24,2024-02-25,L005,store,P002,ACG
+R030,Berwick Show,2024,2024-02-24,2024-02-25,L005,store,P003,SCG
+R031,Berwick Show,2025,2025-02-22,2025-02-23,L005,store,P002,ACG
+R032,Berwick Show,2025,2025-02-22,2025-02-23,L005,store,P003,SCG
+R033,Berwick Show,2026,2026-02-21,2026-02-22,L005,store,P002,ACG
+R034,Berwick Show,2026,2026-02-21,2026-02-22,L005,store,P003,SCG
+R035,Berwick Show,2027,2027-02-27,2027-02-28,L005,store,P002,ACG
+R036,Berwick Show,2027,2027-02-27,2027-02-28,L005,store,P003,SCG
+R037,CMC Rocks (Country Music Festival),2023,2023-03-15,2023-03-17,L006,store,P004,ACG
+R038,CMC Rocks (Country Music Festival),2023,2023-03-15,2023-03-17,L006,store,P005,SCG
+R039,CMC Rocks (Country Music Festival),2024,2024-03-15,2024-03-17,L006,store,P004,ACG
+R040,CMC Rocks (Country Music Festival),2024,2024-03-15,2024-03-17,L006,store,P005,SCG
+R041,CMC Rocks (Country Music Festival),2025,2025-03-21,2025-03-23,L006,store,P004,ACG
+R042,CMC Rocks (Country Music Festival),2025,2025-03-21,2025-03-23,L006,store,P005,SCG
+R043,CMC Rocks (Country Music Festival),2026,2026-03-20,2026-03-22,L006,store,P004,ACG
+R044,CMC Rocks (Country Music Festival),2026,2026-03-20,2026-03-22,L006,store,P005,SCG
+R045,CMC Rocks (Country Music Festival),2027,2027-03-19,2027-03-21,L006,store,P004,ACG
+R046,CMC Rocks (Country Music Festival),2027,2027-03-19,2027-03-21,L006,store,P005,SCG
+R047,Canberra Day,2023,2023-03-11,2023-03-14,L007,store,P006,ACG
+R048,Canberra Day,2023,2023-03-11,2023-03-14,L007,store,P007,SCG
+R049,Canberra Day,2024,2024-03-09,2024-03-12,L007,store,P006,ACG
+R050,Canberra Day,2024,2024-03-09,2024-03-12,L007,store,P007,SCG
+R051,Canberra Day,2025,2025-03-08,2025-03-11,L007,store,P006,ACG
+R052,Canberra Day,2025,2025-03-08,2025-03-11,L007,store,P007,SCG
+R053,Canberra Day,2026,2026-03-07,2026-03-10,L007,store,P006,ACG
+R054,Canberra Day,2026,2026-03-07,2026-03-10,L007,store,P007,SCG
+R055,Canberra Day,2027,2027-03-06,2027-03-09,L007,store,P006,ACG
+R056,Canberra Day,2027,2027-03-06,2027-03-09,L007,store,P007,SCG
+R057,Cherry Festival,2024,2024-11-16,2024-11-16,L008,store,P001,all
+R058,Cherry Festival,2024,2024-11-17,2024-11-18,L008,store,P001,all
+R059,Cherry Festival,2025,2025-11-15,2025-11-15,L008,store,P001,all
+R060,Cherry Festival,2025,2025-11-16,2025-11-17,L008,store,P001,all
+R061,Cherry Festival,2026,2026-11-14,2026-11-14,L008,store,P001,all
+R062,Cherry Festival,2026,2026-11-15,2026-11-16,L008,store,P001,all
+R063,Dalby Show public holiday,2025,2025-04-11,2025-04-11,L009,store,P001,all
+R064,Dalby Show public holiday,2026,2026-04-10,2026-04-10,L009,store,P001,all
+R065,Dalby Show public holiday,2027,2027-04-09,2027-04-09,L009,store,P001,all
+R066,Einbunpin Festival,2025,2025-07-26,2025-07-28,L010,store,P001,all
+R067,Einbunpin Festival,2026,2026-07-25,2026-07-27,L010,store,P001,all
+R068,Einbunpin Festival,2027,2027-07-24,2027-07-26,L010,store,P001,all
+R069,Father's Day,2023,2023-09-02,2023-09-03,L003,national,P001,all
+R070,Father's Day,2024,2024-08-31,2024-09-01,L003,national,P001,all
+R071,Father's Day,2025,2025-09-06,2025-09-07,L003,national,P001,all
+R072,Father's Day,2026,2026-09-05,2026-09-06,L003,national,P001,all
+R073,Father's Day,2027,2027-09-04,2027-09-05,L003,national,P001,all
+R074,Glenelg Christmas Pageant,2023,2023-11-26,2023-11-26,L011,store,P001,all
+R075,Glenelg Christmas Pageant,2024,2024-11-25,2024-11-25,L011,store,P001,all
+R076,Glenelg Christmas Pageant,2025,2025-11-24,2025-11-24,L011,store,P001,all
+R077,Gold Coast Show,2023,2023-09-01,2023-09-05,L012,store,P001,all
+R078,Gold Coast Show,2024,2024-08-30,2024-09-03,L012,store,P001,all
+R079,Gold Coast Show,2025,2025-08-29,2025-09-02,L012,store,P001,all
+R080,Gold Coast Show,2026,2026-08-28,2026-09-01,L012,store,P001,all
+R081,Gold Coast Show,2027,2027-08-27,2027-08-31,L012,store,P001,all
+R082,Gympie Muster,2023,2023-08-22,2023-08-27,L013,store,P001,all
+R083,Gympie Muster,2024,2024-08-20,2024-08-25,L013,store,P001,all
+R084,Gympie Muster,2025,2025-08-26,2025-08-31,L013,store,P001,all
+R085,Gympie Muster,2026,2026-08-25,2026-08-30,L013,store,P001,all
+R086,Gympie Muster,2027,2027-08-26,2027-08-29,L013,store,P001,all
+R087,Gympie Show,2025,2025-05-15,2025-05-17,L013,store,P001,all
+R088,Gympie Show,2026,2026-05-14,2026-05-16,L013,store,P001,all
+R089,Gympie Show,2027,2027-05-13,2027-05-15,L013,store,P001,all
+R090,Halloween,2023,2023-10-31,2023-10-31,L003,national,P008,ACG
+R091,Halloween,2023,2023-10-31,2023-10-31,L003,national,P009,SCG
+R092,Halloween,2024,2024-10-31,2024-10-31,L003,national,P008,ACG
+R093,Halloween,2024,2024-10-31,2024-10-31,L003,national,P009,SCG
+R094,Halloween,2025,2025-10-31,2025-10-31,L003,national,P008,ACG
+R095,Halloween,2025,2025-10-31,2025-10-31,L003,national,P009,SCG
+R096,Halloween,2026,2026-10-31,2026-10-31,L003,national,P008,ACG
+R097,Halloween,2026,2026-10-31,2026-10-31,L003,national,P009,SCG
+R098,Halloween,2027,2027-10-31,2027-10-31,L003,national,P008,ACG
+R099,Halloween,2027,2027-10-31,2027-10-31,L003,national,P009,SCG
+R100,Jacaranda Festival,2023,2023-10-27,2023-11-05,L014,store,P010,ACG
+R101,Jacaranda Festival,2023,2023-10-27,2023-11-05,L014,store,P011,SCG
+R102,Jacaranda Festival,2024,2024-10-25,2024-11-03,L014,store,P010,ACG
+R103,Jacaranda Festival,2024,2024-10-25,2024-11-03,L014,store,P011,SCG
+R104,Jacaranda Festival,2025,2025-10-24,2025-11-02,L014,store,P010,ACG
+R105,Jacaranda Festival,2025,2025-10-24,2025-11-02,L014,store,P011,SCG
+R106,Jacaranda Festival,2026,2026-10-30,2026-11-08,L014,store,P010,ACG
+R107,Jacaranda Festival,2026,2026-10-30,2026-11-08,L014,store,P011,SCG
+R108,King's Birthday,2023,2023-06-10,2023-06-13,L015,state,P001,all
+R109,King's Birthday,2023,2023-06-10,2023-06-13,L007,store,P001,all
+R110,King's Birthday,2023,2023-06-11,2023-06-13,L002,state,P001,all
+R111,King's Birthday,2023,2023-06-11,2023-06-13,L001,state,P001,all
+R112,King's Birthday,2023,2023-09-23,2023-09-26,L016,state,P001,all
+R113,King's Birthday,2023,2023-10-01,2023-10-03,L017,state,P001,all
+R114,King's Birthday,2024,2024-06-08,2024-06-11,L015,state,P001,all
+R115,King's Birthday,2024,2024-06-08,2024-06-11,L007,store,P001,all
+R116,King's Birthday,2024,2024-06-09,2024-06-11,L002,state,P001,all
+R117,King's Birthday,2024,2024-06-09,2024-06-11,L001,state,P001,all
+R118,King's Birthday,2024,2024-09-21,2024-09-24,L016,state,P001,all
+R119,King's Birthday,2025,2025-06-07,2025-06-10,L015,state,P001,all
+R120,King's Birthday,2025,2025-06-07,2025-06-10,L007,store,P001,all
+R121,King's Birthday,2025,2025-06-08,2025-06-10,L002,state,P001,all
+R122,King's Birthday,2025,2025-06-08,2025-06-10,L001,state,P001,all
+R123,King's Birthday,2025,2025-09-27,2025-09-30,L016,state,P001,all
+R124,King's Birthday,2025,2025-10-05,2025-10-07,L017,state,P001,all
+R125,King's Birthday,2026,2026-06-06,2026-06-09,L015,state,P001,all
+R126,King's Birthday,2026,2026-06-06,2026-06-09,L007,store,P001,all
+R127,King's Birthday,2026,2026-06-07,2026-06-09,L002,state,P001,all
+R128,King's Birthday,2026,2026-06-07,2026-06-09,L001,state,P001,all
+R129,King's Birthday,2026,2026-09-26,2026-09-29,L016,state,P001,all
+R130,King's Birthday,2026,2026-10-04,2026-10-06,L017,state,P001,all
+R131,King's Birthday,2027,2027-06-12,2027-06-15,L015,state,P001,all
+R132,King's Birthday,2027,2027-06-12,2027-06-15,L007,store,P001,all
+R133,King's Birthday,2027,2027-06-13,2027-06-15,L002,state,P001,all
+R134,King's Birthday,2027,2027-06-13,2027-06-15,L001,state,P001,all
+R135,King's Birthday,2027,2027-09-25,2027-09-28,L016,state,P001,all
+R136,King's Birthday,2027,2027-10-03,2027-10-05,L017,state,P001,all
+R137,Labour Day,2023,2023-03-04,2023-03-07,L016,state,P001,all
+R138,Labour Day,2023,2023-03-11,2023-03-14,L001,state,P001,all
+R139,Labour Day,2023,2023-05-01,2023-05-02,L017,state,P001,all
+R140,Labour Day,2023,2023-09-30,2023-10-03,L015,state,P001,all
+R141,Labour Day,2023,2023-09-30,2023-10-03,L007,store,P001,all
+R142,Labour Day,2023,2023-10-01,2023-10-03,L002,state,P001,all
+R143,Labour Day,2024,2024-03-02,2024-03-05,L016,state,P001,all
+R144,Labour Day,2024,2024-03-09,2024-03-12,L001,state,P001,all
+R145,Labour Day,2024,2024-05-06,2024-05-07,L017,state,P001,all
+R146,Labour Day,2024,2024-10-05,2024-10-08,L015,state,P001,all
+R147,Labour Day,2024,2024-10-05,2024-10-08,L007,store,P001,all
+R148,Labour Day,2025,2025-03-01,2025-03-04,L016,state,P001,all
+R149,Labour Day,2025,2025-03-08,2025-03-11,L001,state,P001,all
+R150,Labour Day,2025,2025-05-05,2025-05-06,L017,state,P001,all
+R151,Labour Day,2025,2025-10-04,2025-10-07,L015,state,P001,all
+R152,Labour Day,2025,2025-10-04,2025-10-07,L007,store,P001,all
+R153,Labour Day,2025,2025-10-05,2025-10-07,L002,state,P001,all
+R154,Labour Day,2026,2026-02-28,2026-03-03,L016,state,P001,all
+R155,Labour Day,2026,2026-03-07,2026-03-10,L001,state,P001,all
+R156,Labour Day,2026,2026-05-04,2026-05-05,L017,state,P001,all
+R157,Labour Day,2026,2026-10-03,2026-10-06,L015,state,P001,all
+R158,Labour Day,2026,2026-10-03,2026-10-06,L007,store,P001,all
+R159,Labour Day,2026,2026-10-04,2026-10-06,L002,state,P001,all
+R160,Labour Day,2027,2027-02-27,2027-03-02,L016,state,P001,all
+R161,Labour Day,2027,2027-03-06,2027-03-09,L001,state,P001,all
+R162,Labour Day,2027,2027-05-03,2027-05-04,L017,state,P001,all
+R163,Labour Day,2027,2027-10-02,2027-10-05,L015,state,P001,all
+R164,Labour Day,2027,2027-10-02,2027-10-05,L007,store,P001,all
+R165,Labour Day,2027,2027-10-03,2027-10-05,L002,state,P001,all
+R166,MOTOGP WEEK,2023,2023-10-17,2023-10-19,L018,store,P001,all
+R167,MOTOGP WEEK,2024,2024-10-15,2024-10-17,L018,store,P001,all
+R168,MOTOGP WEEK,2025,2025-10-14,2025-10-16,L018,store,P001,all
+R169,MOTOGP WEEK,2026,2026-10-20,2026-10-22,L018,store,P001,all
+R170,Mackay Show public holiday,2025,2025-06-19,2025-06-20,L019,store,P001,all
+R171,Mackay Show public holiday,2026,2026-06-18,2026-06-19,L019,store,P001,all
+R172,Mackay Show public holiday,2027,2027-06-17,2027-06-18,L019,store,P001,all
+R173,Maitland Steamfest,2024,2024-04-13,2024-04-13,L020,store,P012,ACG
+R174,Maitland Steamfest,2024,2024-04-13,2024-04-13,L020,store,P013,SCG
+R175,Maitland Steamfest,2025,2025-04-12,2025-04-12,L020,store,P012,ACG
+R176,Maitland Steamfest,2025,2025-04-12,2025-04-12,L020,store,P013,SCG
+R177,Maitland Steamfest,2026,2026-04-18,2026-04-18,L020,store,P012,ACG
+R178,Maitland Steamfest,2026,2026-04-18,2026-04-18,L020,store,P013,SCG
+R179,Maitland Steamfest,2027,2027-04-17,2027-04-17,L020,store,P012,ACG
+R180,Maitland Steamfest,2027,2027-04-17,2027-04-17,L020,store,P013,SCG
+R181,Melbourne Cup Day,2023,2023-11-04,2023-11-08,L001,state,P001,all
+R182,Melbourne Cup Day,2024,2024-11-02,2024-11-06,L001,state,P001,all
+R183,Melbourne Cup Day,2025,2025-11-01,2025-11-05,L001,state,P001,all
+R184,Melbourne Cup Day,2026,2026-10-31,2026-11-04,L001,state,P001,all
+R185,Melbourne Cup Day,2027,2027-10-30,2027-11-03,L001,state,P001,all
+R186,Merimbula Jazz Festival,2023,2023-06-09,2023-06-12,L021,store,P001,all
+R187,Merimbula Jazz Festival,2024,2024-06-07,2024-06-10,L021,store,P001,all
+R188,Merimbula Jazz Festival,2025,2025-06-06,2025-06-09,L021,store,P001,all
+R189,Merimbula Jazz Festival,2026,2026-06-05,2026-06-08,L021,store,P001,all
+R190,Merimbula Jazz Festival,2027,2027-06-11,2027-06-14,L021,store,P001,all
+R191,Mother's Day,2023,2023-05-13,2023-05-15,L003,national,P001,all
+R192,Mother's Day,2024,2024-05-11,2024-05-13,L003,national,P001,all
+R193,Mother's Day,2025,2025-05-10,2025-05-12,L003,national,P001,all
+R194,Mother's Day,2026,2026-05-09,2026-05-11,L003,national,P001,all
+R195,Mother's Day,2027,2027-05-08,2027-05-10,L003,national,P001,all
+R196,Mulletfest,2025,2025-02-22,2025-02-22,L022,store,P001,all
+R197,Mundi Mundi Bash (Broken Hill),2025,2025-08-21,2025-08-24,L023,store,P014,ACG
+R198,Mundi Mundi Bash (Broken Hill),2025,2025-08-21,2025-08-24,L023,store,P015,SCG
+R199,Mundi Mundi Bash (Broken Hill),2026,2026-08-20,2026-08-22,L023,store,P014,ACG
+R200,Mundi Mundi Bash (Broken Hill),2026,2026-08-20,2026-08-22,L023,store,P015,SCG
+R201,Mundi Mundi Bash (Broken Hill),2026,2026-08-23,2026-08-23,L023,store,P014,ACG
+R202,Mundi Mundi Bash (Broken Hill),2026,2026-08-23,2026-08-23,L023,store,P015,SCG
+R203,Mundi Mundi Bash (Broken Hill),2027,2027-08-12,2027-08-15,L023,store,P014,ACG
+R204,Mundi Mundi Bash (Broken Hill),2027,2027-08-12,2027-08-15,L023,store,P015,SCG
+R205,Narooma Oyster Festival,2023,2023-05-05,2023-05-07,L024,store,P001,all
+R206,Narooma Oyster Festival,2024,2024-05-03,2024-05-05,L024,store,P001,all
+R207,Narooma Oyster Festival,2025,2025-05-02,2025-05-04,L024,store,P001,all
+R208,Narooma Oyster Festival,2026,2026-05-01,2026-05-03,L024,store,P001,all
+R209,Narooma Oyster Festival,2027,2027-05-07,2027-05-09,L024,store,P001,all
+R210,Nostalgia Festival,2023,2023-03-24,2023-03-26,L022,store,P016,ACG
+R211,Nostalgia Festival,2023,2023-03-24,2023-03-26,L022,store,P017,SCG
+R212,Nostalgia Festival,2024,2024-03-22,2024-03-24,L022,store,P016,ACG
+R213,Nostalgia Festival,2024,2024-03-22,2024-03-24,L022,store,P017,SCG
+R214,Nostalgia Festival,2025,2025-03-28,2025-04-01,L022,store,P016,ACG
+R215,Nostalgia Festival,2025,2025-03-28,2025-04-01,L022,store,P017,SCG
+R216,Nostalgia Festival,2026,2026-03-27,2026-03-29,L022,store,P016,ACG
+R217,Nostalgia Festival,2026,2026-03-27,2026-03-29,L022,store,P017,SCG
+R218,Nostalgia Festival,2027,2027-03-19,2027-03-21,L022,store,P016,ACG
+R219,Nostalgia Festival,2027,2027-03-19,2027-03-21,L022,store,P017,SCG
+R220,Parkes Elvis Festival,2025,2025-01-11,2025-01-13,L025,store,P001,all
+R221,Parkes Elvis Festival,2026,2026-01-10,2026-01-12,L025,store,P001,all
+R222,Parkes Elvis Festival,2027,2027-01-09,2027-01-11,L025,store,P001,all
+R223,Parkes Show Day - 1/2 Day Public Holiday,2023,2023-08-29,2023-08-29,L025,store,P001,all
+R224,Parkes Show Day - 1/2 Day Public Holiday,2024,2024-08-27,2024-08-27,L025,store,P001,all
+R225,Parkes Show Day - 1/2 Day Public Holiday,2025,2025-08-26,2025-08-26,L025,store,P001,all
+R226,Parkes Show Day - 1/2 Day Public Holiday,2026,2026-09-01,2026-09-01,L025,store,P001,all
+R227,Parkes Show Day - 1/2 Day Public Holiday,2027,2027-08-31,2027-08-31,L025,store,P001,all
+R228,Reconciliation Day,2023,2023-05-27,2023-05-29,L007,store,P018,ACG
+R229,Reconciliation Day,2024,2024-05-25,2024-05-27,L007,store,P018,ACG
+R230,Reconciliation Day,2025,2025-05-31,2025-06-02,L007,store,P018,ACG
+R231,Reconciliation Day,2026,2026-05-30,2026-06-01,L007,store,P018,ACG
+R232,Reconciliation Day,2027,2027-05-29,2027-05-31,L007,store,P018,ACG
+R233,Relish Food and Wine Festival,2025,2025-06-13,2025-06-15,L026,store,P001,all
+R234,Relish Food and Wine Festival,2026,2026-06-05,2026-06-07,L026,store,P001,all
+R235,Relish Food and Wine Festival,2027,2027-06-04,2027-06-06,L026,store,P001,all
+R236,Rockhampton Agricultural Show,2025,2025-06-12,2025-06-13,L027,store,P001,all
+R237,Rockhampton Agricultural Show,2026,2026-06-11,2026-06-12,L027,store,P001,all
+R238,Rockhampton Agricultural Show,2027,2027-06-10,2027-06-11,L027,store,P001,all
+R239,Royal Adelaide Show,2023,2023-09-07,2023-09-10,L028,store,P019,ACG
+R240,Royal Adelaide Show,2023,2023-09-07,2023-09-10,L028,store,P020,SCG
+R241,Royal Adelaide Show,2024,2024-09-05,2024-09-08,L028,store,P019,ACG
+R242,Royal Adelaide Show,2024,2024-09-05,2024-09-08,L028,store,P020,SCG
+R243,Royal Adelaide Show,2025,2025-09-04,2025-09-07,L028,store,P019,ACG
+R244,Royal Adelaide Show,2025,2025-09-04,2025-09-07,L028,store,P020,SCG
+R245,Royal Adelaide Show,2026,2026-09-10,2026-09-13,L028,store,P019,ACG
+R246,Royal Adelaide Show,2026,2026-09-10,2026-09-13,L028,store,P020,SCG
+R247,Royal Adelaide Show,2027,2027-09-09,2027-09-12,L028,store,P019,ACG
+R248,Royal Adelaide Show,2027,2027-09-09,2027-09-12,L028,store,P020,SCG
+R249,Schoolies / School Leavers,2024,2024-11-17,2024-11-21,L029,store,P001,all
+R250,St Kilda Festival,2025,2025-02-16,2025-02-16,L030,store,P001,all
+R251,St Kilda Festival,2026,2026-02-15,2026-02-15,L030,store,P001,all
+R252,St Kilda Festival,2027,2027-02-21,2027-02-21,L030,store,P001,all
+R253,Stannthorpe Show Holiday,2024,2024-02-02,2024-02-02,L031,store,P001,all
+R254,Stannthorpe Show Holiday,2025,2025-01-31,2025-01-31,L031,store,P001,all
+R255,Stannthorpe Show Holiday,2026,2026-01-30,2026-01-30,L031,store,P001,all
+R256,Stannthorpe Show Holiday,2027,2027-01-29,2027-01-29,L031,store,P001,all
+R257,State of Origin Game 1,2023,2023-05-30,2023-06-01,L015,state,P021,SCG
+R258,State of Origin Game 1,2023,2023-05-30,2023-06-01,L017,state,P021,SCG
+R259,State of Origin Game 1,2024,2024-06-04,2024-06-06,L015,state,P021,SCG
+R260,State of Origin Game 1,2024,2024-06-04,2024-06-06,L017,state,P021,SCG
+R261,State of Origin Game 1,2025,2025-05-27,2025-05-29,L015,state,P021,SCG
+R262,State of Origin Game 1,2025,2025-05-27,2025-05-29,L017,state,P021,SCG
+R263,State of Origin Game 1,2026,2026-05-26,2026-05-28,L015,state,P021,SCG
+R264,State of Origin Game 1,2026,2026-05-26,2026-05-28,L017,state,P021,SCG
+R265,State of Origin Game 1,2027,2027-05-25,2027-05-27,L015,state,P021,SCG
+R266,State of Origin Game 1,2027,2027-05-25,2027-05-27,L017,state,P021,SCG
+R267,State of Origin Game 2,2023,2023-06-21,2023-06-21,L015,state,P008,ACG
+R268,State of Origin Game 2,2023,2023-06-21,2023-06-21,L007,store,P008,ACG
+R269,State of Origin Game 2,2023,2023-06-21,2023-06-21,L017,state,P008,ACG
+R270,State of Origin Game 2,2023,2023-06-21,2023-06-21,L015,state,P022,SCG
+R271,State of Origin Game 2,2023,2023-06-21,2023-06-21,L007,store,P022,SCG
+R272,State of Origin Game 2,2023,2023-06-21,2023-06-21,L017,state,P022,SCG
+R273,State of Origin Game 2,2024,2024-06-26,2024-06-26,L015,state,P008,ACG
+R274,State of Origin Game 2,2024,2024-06-26,2024-06-26,L007,store,P008,ACG
+R275,State of Origin Game 2,2024,2024-06-26,2024-06-26,L017,state,P008,ACG
+R276,State of Origin Game 2,2024,2024-06-26,2024-06-26,L015,state,P022,SCG
+R277,State of Origin Game 2,2024,2024-06-26,2024-06-26,L007,store,P022,SCG
+R278,State of Origin Game 2,2024,2024-06-26,2024-06-26,L017,state,P022,SCG
+R279,State of Origin Game 2,2025,2025-06-18,2025-06-18,L015,state,P008,ACG
+R280,State of Origin Game 2,2025,2025-06-18,2025-06-18,L007,store,P008,ACG
+R281,State of Origin Game 2,2025,2025-06-18,2025-06-18,L017,state,P008,ACG
+R282,State of Origin Game 2,2025,2025-06-18,2025-06-18,L015,state,P022,SCG
+R283,State of Origin Game 2,2025,2025-06-18,2025-06-18,L007,store,P022,SCG
+R284,State of Origin Game 2,2025,2025-06-18,2025-06-18,L017,state,P022,SCG
+R285,State of Origin Game 2,2026,2026-06-17,2026-06-17,L015,state,P008,ACG
+R286,State of Origin Game 2,2026,2026-06-17,2026-06-17,L007,store,P008,ACG
+R287,State of Origin Game 2,2026,2026-06-17,2026-06-17,L017,state,P008,ACG
+R288,State of Origin Game 2,2026,2026-06-17,2026-06-17,L015,state,P022,SCG
+R289,State of Origin Game 2,2026,2026-06-17,2026-06-17,L007,store,P022,SCG
+R290,State of Origin Game 2,2026,2026-06-17,2026-06-17,L017,state,P022,SCG
+R291,State of Origin Game 2,2027,2027-06-16,2027-06-16,L015,state,P008,ACG
+R292,State of Origin Game 2,2027,2027-06-16,2027-06-16,L007,store,P008,ACG
+R293,State of Origin Game 2,2027,2027-06-16,2027-06-16,L017,state,P008,ACG
+R294,State of Origin Game 2,2027,2027-06-16,2027-06-16,L015,state,P022,SCG
+R295,State of Origin Game 2,2027,2027-06-16,2027-06-16,L007,store,P022,SCG
+R296,State of Origin Game 2,2027,2027-06-16,2027-06-16,L017,state,P022,SCG
+R297,State of Origin Game 3,2023,2023-07-11,2023-07-12,L015,state,P008,ACG
+R298,State of Origin Game 3,2023,2023-07-11,2023-07-12,L007,store,P008,ACG
+R299,State of Origin Game 3,2023,2023-07-11,2023-07-12,L015,state,P023,SCG
+R300,State of Origin Game 3,2023,2023-07-11,2023-07-12,L007,store,P023,SCG
+R301,State of Origin Game 3,2023,2023-07-12,2023-07-12,L017,state,P008,ACG
+R302,State of Origin Game 3,2023,2023-07-12,2023-07-12,L017,state,P023,SCG
+R303,State of Origin Game 3,2024,2024-07-16,2024-07-17,L015,state,P008,ACG
+R304,State of Origin Game 3,2024,2024-07-16,2024-07-17,L007,store,P008,ACG
+R305,State of Origin Game 3,2024,2024-07-16,2024-07-17,L015,state,P023,SCG
+R306,State of Origin Game 3,2024,2024-07-16,2024-07-17,L007,store,P023,SCG
+R307,State of Origin Game 3,2024,2024-07-17,2024-07-17,L017,state,P008,ACG
+R308,State of Origin Game 3,2024,2024-07-17,2024-07-17,L017,state,P023,SCG
+R309,State of Origin Game 3,2025,2025-07-08,2025-07-09,L015,state,P008,ACG
+R310,State of Origin Game 3,2025,2025-07-08,2025-07-09,L007,store,P008,ACG
+R311,State of Origin Game 3,2025,2025-07-08,2025-07-09,L015,state,P023,SCG
+R312,State of Origin Game 3,2025,2025-07-08,2025-07-09,L007,store,P023,SCG
+R313,State of Origin Game 3,2025,2025-07-09,2025-07-09,L017,state,P008,ACG
+R314,State of Origin Game 3,2025,2025-07-09,2025-07-09,L017,state,P023,SCG
+R315,State of Origin Game 3,2026,2026-07-07,2026-07-08,L015,state,P008,ACG
+R316,State of Origin Game 3,2026,2026-07-07,2026-07-08,L007,store,P008,ACG
+R317,State of Origin Game 3,2026,2026-07-07,2026-07-08,L015,state,P023,SCG
+R318,State of Origin Game 3,2026,2026-07-07,2026-07-08,L007,store,P023,SCG
+R319,State of Origin Game 3,2026,2026-07-08,2026-07-08,L017,state,P008,ACG
+R320,State of Origin Game 3,2026,2026-07-08,2026-07-08,L017,state,P023,SCG
+R321,State of Origin Game 3,2027,2027-07-06,2027-07-07,L015,state,P008,ACG
+R322,State of Origin Game 3,2027,2027-07-06,2027-07-07,L007,store,P008,ACG
+R323,State of Origin Game 3,2027,2027-07-06,2027-07-07,L015,state,P023,SCG
+R324,State of Origin Game 3,2027,2027-07-06,2027-07-07,L007,store,P023,SCG
+R325,State of Origin Game 3,2027,2027-07-07,2027-07-07,L017,state,P008,ACG
+R326,State of Origin Game 3,2027,2027-07-07,2027-07-07,L017,state,P023,SCG
+R327,Sunshine Coast Agricultural Show,2025,2025-06-13,2025-06-13,L032,store,P001,all
+R328,Sunshine Coast Agricultural Show,2026,2026-06-12,2026-06-12,L032,store,P001,all
+R329,Sunshine Coast Agricultural Show,2027,2027-06-11,2027-06-11,L032,store,P001,all
+R330,The Royal Queensland Show,2023,2023-08-16,2023-08-18,L033,store,P001,all
+R331,The Royal Queensland Show,2024,2024-08-14,2024-08-16,L033,store,P001,all
+R332,The Royal Queensland Show,2025,2025-08-13,2025-08-15,L033,store,P001,all
+R333,The Royal Queensland Show,2026,2026-08-12,2026-08-14,L033,store,P001,all
+R334,The Royal Queensland Show,2027,2027-08-11,2027-08-13,L033,store,P001,all
+R335,Toowoomba Show Holiday,2023,2023-03-31,2023-03-31,L034,store,P001,all
+R336,Toowoomba Show Holiday,2024,2024-04-19,2024-04-19,L034,store,P001,all
+R337,Toowoomba Show Holiday,2025,2025-03-28,2025-03-28,L034,store,P001,all
+R338,Toowoomba Show Holiday,2026,2026-03-27,2026-03-27,L034,store,P001,all
+R339,Toowoomba Show Holiday,2027,2027-04-16,2027-04-16,L034,store,P001,all
+R340,Tour Down Under,2023,2023-01-17,2023-01-22,L035,store,P001,all
+R341,Tour Down Under,2025,2025-01-22,2025-01-22,L036,store,P001,all
+R342,Tour Down Under,2026,2026-01-20,2026-01-25,L035,store,P001,all
+R343,Tour Down Under,2027,2027-01-19,2027-01-23,L035,store,P001,all
+R344,Townsville Show public holiday,2025,2025-07-08,2025-07-08,L037,store,P001,all
+R345,Townsville Show public holiday,2026,2026-07-07,2026-07-07,L037,store,P001,all
+R346,Townsville Show public holiday,2027,2027-07-06,2027-07-06,L037,store,P001,all
+R347,Valentine's Day,2023,2023-02-13,2023-02-14,L003,national,P008,ACG
+R348,Valentine's Day,2023,2023-02-13,2023-02-14,L003,national,P024,SCG
+R349,Valentine's Day,2023,2023-02-13,2023-02-14,L003,national,P025,SCG
+R350,Valentine's Day,2024,2024-02-13,2024-02-14,L003,national,P008,ACG
+R351,Valentine's Day,2024,2024-02-13,2024-02-14,L003,national,P024,SCG
+R352,Valentine's Day,2024,2024-02-13,2024-02-14,L003,national,P025,SCG
+R353,Valentine's Day,2025,2025-02-13,2025-02-14,L003,national,P008,ACG
+R354,Valentine's Day,2025,2025-02-13,2025-02-14,L003,national,P024,SCG
+R355,Valentine's Day,2025,2025-02-13,2025-02-14,L003,national,P025,SCG
+R356,Valentine's Day,2026,2026-02-13,2026-02-14,L003,national,P008,ACG
+R357,Valentine's Day,2026,2026-02-13,2026-02-14,L003,national,P024,SCG
+R358,Valentine's Day,2026,2026-02-13,2026-02-14,L003,national,P025,SCG
+R359,Valentine's Day,2027,2027-02-13,2027-02-14,L003,national,P008,ACG
+R360,Valentine's Day,2027,2027-02-13,2027-02-14,L003,national,P024,SCG
+R361,Valentine's Day,2027,2027-02-13,2027-02-14,L003,national,P025,SCG
+R362,Warrnambool May Races,2023,2023-05-02,2023-05-04,L038,store,P001,all
+R363,Warrnambool May Races,2024,2024-04-30,2024-05-02,L038,store,P001,all
+R364,Warrnambool May Races,2025,2025-04-29,2025-05-01,L038,store,P001,all
+R365,Warrnambool May Races,2026,2026-05-05,2026-05-07,L038,store,P001,all
+R366,Warrnambool May Races,2027,2027-05-04,2027-05-06,L038,store,P001,all
+R367,Warwick Show Holiday,2023,2023-03-23,2023-03-24,L039,store,P001,all
+R368,Warwick Show Holiday,2024,2024-03-21,2024-03-22,L039,store,P001,all
+R369,Warwick Show Holiday,2025,2025-03-20,2025-03-21,L039,store,P001,all
+R370,Warwick Show Holiday,2026,2026-03-19,2026-03-20,L039,store,P001,all
+R371,Warwick Show Holiday,2027,2027-03-18,2027-03-19,L039,store,P001,all
+R372,Western Australia Day,2023,2023-06-03,2023-06-06,L016,state,P001,all
+R373,Western Australia Day,2024,2024-06-01,2024-06-04,L016,state,P001,all
+R374,Western Australia Day,2025,2025-05-31,2025-06-03,L016,state,P001,all
+R375,Western Australia Day,2026,2026-05-30,2026-06-02,L016,state,P001,all
+R376,Western Australia Day,2027,2027-06-05,2027-06-08,L016,state,P001,all
+R377,Winter Magic Festival,2026,2026-06-19,2026-06-21,L040,store,P001,all
+R378,Winter Magic Festival,2027,2027-06-18,2027-06-20,L040,store,P001,all
+R379,school_holiday_NSW,2023,2023-04-08,2023-04-09,L015,state,P001,all
+R380,school_holiday_NSW,2023,2023-04-08,2023-04-09,L007,store,P001,all
+R381,school_holiday_NSW,2023,2023-04-15,2023-04-16,L015,state,P001,all
+R382,school_holiday_NSW,2023,2023-04-15,2023-04-16,L007,store,P001,all
+R383,school_holiday_NSW,2023,2023-04-22,2023-04-23,L015,state,P001,all
+R384,school_holiday_NSW,2023,2023-04-22,2023-04-23,L007,store,P001,all
+R385,school_holiday_NSW,2023,2023-04-29,2023-04-30,L015,state,P001,all
+R386,school_holiday_NSW,2023,2023-04-29,2023-04-30,L007,store,P001,all
+R387,school_holiday_NSW,2023,2023-07-01,2023-07-02,L015,state,P001,all
+R388,school_holiday_NSW,2023,2023-07-01,2023-07-02,L007,store,P001,all
+R389,school_holiday_NSW,2023,2023-07-08,2023-07-09,L015,state,P001,all
+R390,school_holiday_NSW,2023,2023-07-08,2023-07-09,L007,store,P001,all
+R391,school_holiday_NSW,2023,2023-07-15,2023-07-17,L015,state,P001,all
+R392,school_holiday_NSW,2023,2023-07-15,2023-07-17,L007,store,P001,all
+R393,school_holiday_NSW,2023,2023-07-22,2023-07-23,L015,state,P001,all
+R394,school_holiday_NSW,2023,2023-07-22,2023-07-23,L007,store,P001,all
+R395,school_holiday_NSW,2023,2023-09-23,2023-09-24,L015,state,P001,all
+R396,school_holiday_NSW,2023,2023-09-23,2023-09-24,L007,store,P001,all
+R397,school_holiday_NSW,2023,2023-10-07,2023-10-08,L015,state,P001,all
+R398,school_holiday_NSW,2023,2023-10-07,2023-10-08,L007,store,P001,all
+R399,school_holiday_NSW,2023,2023-10-14,2023-10-15,L015,state,P001,all
+R400,school_holiday_NSW,2023,2023-10-14,2023-10-15,L007,store,P001,all
+R401,school_holiday_NSW,2023,2024-01-27,2024-01-28,L015,state,P001,all
+R402,school_holiday_NSW,2023,2024-01-27,2024-01-28,L007,store,P001,all
+R403,school_holiday_NSW,2023,2024-02-03,2024-02-04,L015,state,P001,all
+R404,school_holiday_NSW,2023,2024-02-03,2024-02-04,L007,store,P001,all
+R405,school_holiday_NSW,2024,2024-04-13,2024-04-14,L015,state,P001,all
+R406,school_holiday_NSW,2024,2024-04-13,2024-04-14,L007,store,P001,all
+R407,school_holiday_NSW,2024,2024-04-20,2024-04-21,L015,state,P001,all
+R408,school_holiday_NSW,2024,2024-04-20,2024-04-21,L007,store,P001,all
+R409,school_holiday_NSW,2024,2024-04-27,2024-04-28,L015,state,P001,all
+R410,school_holiday_NSW,2024,2024-04-27,2024-04-28,L007,store,P001,all
+R411,school_holiday_NSW,2024,2024-05-04,2024-05-05,L015,state,P001,all
+R412,school_holiday_NSW,2024,2024-05-04,2024-05-05,L007,store,P001,all
+R413,school_holiday_NSW,2024,2024-07-06,2024-07-07,L015,state,P001,all
+R414,school_holiday_NSW,2024,2024-07-06,2024-07-07,L007,store,P001,all
+R415,school_holiday_NSW,2024,2024-07-13,2024-07-14,L015,state,P001,all
+R416,school_holiday_NSW,2024,2024-07-13,2024-07-14,L007,store,P001,all
+R417,school_holiday_NSW,2024,2024-07-20,2024-07-22,L015,state,P001,all
+R418,school_holiday_NSW,2024,2024-07-20,2024-07-22,L007,store,P001,all
+R419,school_holiday_NSW,2024,2024-07-27,2024-07-28,L015,state,P001,all
+R420,school_holiday_NSW,2024,2024-07-27,2024-07-28,L007,store,P001,all
+R421,school_holiday_NSW,2024,2024-09-28,2024-09-29,L015,state,P001,all
+R422,school_holiday_NSW,2024,2024-09-28,2024-09-29,L007,store,P001,all
+R423,school_holiday_NSW,2024,2024-10-12,2024-10-13,L015,state,P001,all
+R424,school_holiday_NSW,2024,2024-10-12,2024-10-13,L007,store,P001,all
+R425,school_holiday_NSW,2024,2024-10-19,2024-10-20,L015,state,P001,all
+R426,school_holiday_NSW,2024,2024-10-19,2024-10-20,L007,store,P001,all
+R427,school_holiday_NSW,2024,2025-02-01,2025-02-02,L015,state,P001,all
+R428,school_holiday_NSW,2024,2025-02-01,2025-02-02,L007,store,P001,all
+R429,school_holiday_NSW,2025,2025-04-12,2025-04-13,L015,state,P001,all
+R430,school_holiday_NSW,2025,2025-04-12,2025-04-13,L007,store,P001,all
+R431,school_holiday_NSW,2025,2025-04-19,2025-04-20,L015,state,P001,all
+R432,school_holiday_NSW,2025,2025-04-19,2025-04-20,L007,store,P001,all
+R433,school_holiday_NSW,2025,2025-04-26,2025-04-27,L015,state,P001,all
+R434,school_holiday_NSW,2025,2025-04-26,2025-04-27,L007,store,P001,all
+R435,school_holiday_NSW,2025,2025-05-03,2025-05-04,L015,state,P001,all
+R436,school_holiday_NSW,2025,2025-05-03,2025-05-04,L007,store,P001,all
+R437,school_holiday_NSW,2025,2025-07-05,2025-07-06,L015,state,P001,all
+R438,school_holiday_NSW,2025,2025-07-05,2025-07-06,L007,store,P001,all
+R439,school_holiday_NSW,2025,2025-07-12,2025-07-13,L015,state,P001,all
+R440,school_holiday_NSW,2025,2025-07-12,2025-07-13,L007,store,P001,all
+R441,school_holiday_NSW,2025,2025-07-19,2025-07-21,L015,state,P001,all
+R442,school_holiday_NSW,2025,2025-07-19,2025-07-21,L007,store,P001,all
+R443,school_holiday_NSW,2025,2025-07-26,2025-07-27,L015,state,P001,all
+R444,school_holiday_NSW,2025,2025-07-26,2025-07-27,L007,store,P001,all
+R445,school_holiday_NSW,2025,2025-09-27,2025-09-28,L015,state,P001,all
+R446,school_holiday_NSW,2025,2025-09-27,2025-09-28,L007,store,P001,all
+R447,school_holiday_NSW,2025,2025-10-11,2025-10-12,L015,state,P001,all
+R448,school_holiday_NSW,2025,2025-10-11,2025-10-12,L007,store,P001,all
+R449,school_holiday_NSW,2025,2025-10-18,2025-10-19,L015,state,P001,all
+R450,school_holiday_NSW,2025,2025-10-18,2025-10-19,L007,store,P001,all
+R451,school_holiday_NSW,2025,2026-01-31,2026-02-01,L015,state,P001,all
+R452,school_holiday_NSW,2025,2026-01-31,2026-02-01,L007,store,P001,all
+R453,school_holiday_NSW,2025,2026-02-07,2026-02-08,L015,state,P001,all
+R454,school_holiday_NSW,2025,2026-02-07,2026-02-08,L007,store,P001,all
+R455,school_holiday_NSW,2026,2026-04-04,2026-04-05,L015,state,P001,all
+R456,school_holiday_NSW,2026,2026-04-04,2026-04-05,L007,store,P001,all
+R457,school_holiday_NSW,2026,2026-04-11,2026-04-12,L015,state,P001,all
+R458,school_holiday_NSW,2026,2026-04-11,2026-04-12,L007,store,P001,all
+R459,school_holiday_NSW,2026,2026-04-18,2026-04-19,L015,state,P001,all
+R460,school_holiday_NSW,2026,2026-04-18,2026-04-19,L007,store,P001,all
+R461,school_holiday_NSW,2026,2026-07-04,2026-07-05,L015,state,P001,all
+R462,school_holiday_NSW,2026,2026-07-04,2026-07-05,L007,store,P001,all
+R463,school_holiday_NSW,2026,2026-07-11,2026-07-12,L015,state,P001,all
+R464,school_holiday_NSW,2026,2026-07-11,2026-07-12,L007,store,P001,all
+R465,school_holiday_NSW,2026,2026-07-18,2026-07-20,L015,state,P001,all
+R466,school_holiday_NSW,2026,2026-07-18,2026-07-20,L007,store,P001,all
+R467,school_holiday_NSW,2026,2026-07-25,2026-07-26,L015,state,P001,all
+R468,school_holiday_NSW,2026,2026-07-25,2026-07-26,L007,store,P001,all
+R469,school_holiday_NSW,2026,2026-09-26,2026-09-27,L015,state,P001,all
+R470,school_holiday_NSW,2026,2026-09-26,2026-09-27,L007,store,P001,all
+R471,school_holiday_NSW,2026,2026-10-10,2026-10-11,L015,state,P001,all
+R472,school_holiday_NSW,2026,2026-10-10,2026-10-11,L007,store,P001,all
+R473,school_holiday_NSW,2026,2026-10-17,2026-10-18,L015,state,P001,all
+R474,school_holiday_NSW,2026,2026-10-17,2026-10-18,L007,store,P001,all
+R475,school_holiday_NSW,2026,2027-01-30,2027-01-31,L015,state,P001,all
+R476,school_holiday_NSW,2026,2027-01-30,2027-01-31,L007,store,P001,all
+R477,school_holiday_NSW,2026,2027-02-06,2027-02-07,L015,state,P001,all
+R478,school_holiday_NSW,2026,2027-02-06,2027-02-07,L007,store,P001,all
+R479,school_holiday_NSW,2027,2027-04-10,2027-04-11,L015,state,P001,all
+R480,school_holiday_NSW,2027,2027-04-10,2027-04-11,L007,store,P001,all
+R481,school_holiday_NSW,2027,2027-04-17,2027-04-18,L015,state,P001,all
+R482,school_holiday_NSW,2027,2027-04-17,2027-04-18,L007,store,P001,all
+R483,school_holiday_NSW,2027,2027-05-01,2027-05-02,L015,state,P001,all
+R484,school_holiday_NSW,2027,2027-05-01,2027-05-02,L007,store,P001,all
+R485,school_holiday_NSW,2027,2027-07-03,2027-07-04,L015,state,P001,all
+R486,school_holiday_NSW,2027,2027-07-03,2027-07-04,L007,store,P001,all
+R487,school_holiday_NSW,2027,2027-07-10,2027-07-11,L015,state,P001,all
+R488,school_holiday_NSW,2027,2027-07-10,2027-07-11,L007,store,P001,all
+R489,school_holiday_NSW,2027,2027-07-17,2027-07-19,L015,state,P001,all
+R490,school_holiday_NSW,2027,2027-07-17,2027-07-19,L007,store,P001,all
+R491,school_holiday_NSW,2027,2027-07-24,2027-07-25,L015,state,P001,all
+R492,school_holiday_NSW,2027,2027-07-24,2027-07-25,L007,store,P001,all
+R493,school_holiday_NSW,2027,2027-09-25,2027-09-26,L015,state,P001,all
+R494,school_holiday_NSW,2027,2027-09-25,2027-09-26,L007,store,P001,all
+R495,school_holiday_NSW,2027,2027-10-09,2027-10-10,L015,state,P001,all
+R496,school_holiday_NSW,2027,2027-10-09,2027-10-10,L007,store,P001,all
+R497,school_holiday_NSW,2027,2027-10-16,2027-10-17,L015,state,P001,all
+R498,school_holiday_NSW,2027,2027-10-16,2027-10-17,L007,store,P001,all
+R499,school_holiday_NSW,2027,2027-12-25,2027-12-26,L015,state,P001,all
+R500,school_holiday_NSW,2027,2027-12-25,2027-12-26,L007,store,P001,all
+R501,school_holiday_NSW,2027,2028-01-01,2028-01-02,L015,state,P001,all
+R502,school_holiday_NSW,2027,2028-01-01,2028-01-02,L007,store,P001,all
+R503,school_holiday_QLD,2023,2023-04-01,2023-04-02,L017,state,P001,all
+R504,school_holiday_QLD,2023,2023-04-15,2023-04-16,L017,state,P001,all
+R505,school_holiday_QLD,2023,2023-06-24,2023-06-25,L017,state,P001,all
+R506,school_holiday_QLD,2023,2023-07-08,2023-07-09,L017,state,P001,all
+R507,school_holiday_QLD,2023,2023-09-16,2023-09-17,L017,state,P001,all
+R508,school_holiday_QLD,2023,2023-09-30,2023-10-01,L017,state,P001,all
+R509,school_holiday_QLD,2023,2024-01-27,2024-01-28,L017,state,P001,all
+R510,school_holiday_QLD,2024,2024-03-30,2024-03-31,L017,state,P001,all
+R511,school_holiday_QLD,2024,2024-04-13,2024-04-14,L017,state,P001,all
+R512,school_holiday_QLD,2024,2024-06-22,2024-06-23,L017,state,P001,all
+R513,school_holiday_QLD,2024,2024-07-06,2024-07-07,L017,state,P001,all
+R514,school_holiday_QLD,2024,2024-09-14,2024-09-15,L017,state,P001,all
+R515,school_holiday_QLD,2024,2024-09-21,2024-09-22,L017,state,P001,all
+R516,school_holiday_QLD,2024,2024-09-28,2024-09-29,L017,state,P001,all
+R517,school_holiday_QLD,2024,2024-09-30,2024-10-01,L017,state,P001,all
+R518,school_holiday_QLD,2024,2025-01-27,2025-01-28,L017,state,P001,all
+R519,school_holiday_QLD,2024,2025-02-01,2025-02-02,L017,state,P001,all
+R520,school_holiday_QLD,2025,2025-01-11,2025-01-12,L017,state,P001,all
+R521,school_holiday_QLD,2025,2025-04-05,2025-04-06,L017,state,P001,all
+R522,school_holiday_QLD,2025,2025-06-28,2025-06-29,L017,state,P001,all
+R523,school_holiday_QLD,2025,2025-07-05,2025-07-06,L017,state,P001,all
+R524,school_holiday_QLD,2025,2025-07-12,2025-07-13,L017,state,P001,all
+R525,school_holiday_QLD,2025,2025-07-19,2025-07-19,L017,state,P001,all
+R526,school_holiday_QLD,2025,2025-07-20,2025-07-20,L017,state,P001,all
+R527,school_holiday_QLD,2025,2025-09-20,2025-09-21,L017,state,P001,all
+R528,school_holiday_QLD,2025,2025-09-27,2025-09-28,L017,state,P001,all
+R529,school_holiday_QLD,2025,2025-10-04,2025-10-05,L017,state,P001,all
+R530,school_holiday_QLD,2025,2026-01-31,2026-02-01,L017,state,P001,all
+R531,school_holiday_QLD,2026,2026-01-10,2026-01-11,L017,state,P001,all
+R532,school_holiday_QLD,2026,2026-04-04,2026-04-05,L017,state,P001,all
+R533,school_holiday_QLD,2026,2026-04-18,2026-04-19,L017,state,P001,all
+R534,school_holiday_QLD,2026,2026-06-27,2026-06-28,L017,state,P001,all
+R535,school_holiday_QLD,2026,2026-07-04,2026-07-05,L017,state,P001,all
+R536,school_holiday_QLD,2026,2026-07-11,2026-07-12,L017,state,P001,all
+R537,school_holiday_QLD,2026,2026-07-18,2026-07-19,L017,state,P001,all
+R538,school_holiday_QLD,2026,2026-09-19,2026-09-20,L017,state,P001,all
+R539,school_holiday_QLD,2026,2026-09-26,2026-09-27,L017,state,P001,all
+R540,school_holiday_QLD,2026,2026-10-03,2026-10-04,L017,state,P001,all
+R541,school_holiday_QLD,2026,2027-01-30,2027-01-31,L017,state,P001,all
+R542,school_holiday_QLD,2027,2027-01-09,2027-01-10,L017,state,P001,all
+R543,school_holiday_QLD,2027,2027-04-03,2027-04-04,L017,state,P001,all
+R544,school_holiday_QLD,2027,2027-04-10,2027-04-11,L017,state,P001,all
+R545,school_holiday_QLD,2027,2027-06-26,2027-06-27,L017,state,P001,all
+R546,school_holiday_QLD,2027,2027-07-03,2027-07-04,L017,state,P001,all
+R547,school_holiday_QLD,2027,2027-07-10,2027-07-11,L017,state,P001,all
+R548,school_holiday_QLD,2027,2027-07-17,2027-07-18,L017,state,P001,all
+R549,school_holiday_QLD,2027,2027-09-18,2027-09-19,L017,state,P001,all
+R550,school_holiday_QLD,2027,2027-09-25,2027-09-26,L017,state,P001,all
+R551,school_holiday_QLD,2027,2027-10-02,2027-10-03,L017,state,P001,all
+R552,school_holiday_QLD,2027,2028-01-29,2028-01-30,L017,state,P001,all
+R553,school_holiday_SA,2023,2023-04-29,2023-04-30,L002,state,P001,all
+R554,school_holiday_SA,2023,2023-05-06,2023-05-07,L002,state,P001,all
+R555,school_holiday_SA,2023,2023-07-08,2023-07-09,L002,state,P001,all
+R556,school_holiday_SA,2023,2023-07-15,2023-07-16,L002,state,P001,all
+R557,school_holiday_SA,2023,2023-07-22,2023-07-23,L002,state,P001,all
+R558,school_holiday_SA,2023,2023-07-29,2023-07-30,L002,state,P001,all
+R559,school_holiday_SA,2023,2023-10-14,2023-10-15,L002,state,P001,all
+R560,school_holiday_SA,2023,2024-02-03,2024-02-04,L002,state,P001,all
+R561,school_holiday_SA,2024,2024-04-27,2024-04-28,L002,state,P001,all
+R562,school_holiday_SA,2024,2024-05-04,2024-05-05,L002,state,P001,all
+R563,school_holiday_SA,2024,2024-07-06,2024-07-07,L002,state,P001,all
+R564,school_holiday_SA,2024,2024-07-13,2024-07-14,L002,state,P001,all
+R565,school_holiday_SA,2024,2024-07-20,2024-07-21,L002,state,P001,all
+R566,school_holiday_SA,2024,2024-07-27,2024-07-28,L002,state,P001,all
+R567,school_holiday_SA,2024,2024-10-12,2024-10-13,L002,state,P001,all
+R568,school_holiday_SA,2024,2025-02-01,2025-02-02,L002,state,P001,all
+R569,school_holiday_SA,2025,2025-04-12,2025-04-13,L002,state,P001,all
+R570,school_holiday_SA,2025,2025-04-26,2025-04-27,L002,state,P001,all
+R571,school_holiday_SA,2025,2025-05-03,2025-05-04,L002,state,P001,all
+R572,school_holiday_SA,2025,2025-07-05,2025-07-06,L002,state,P001,all
+R573,school_holiday_SA,2025,2025-07-12,2025-07-13,L002,state,P001,all
+R574,school_holiday_SA,2025,2025-07-19,2025-07-20,L002,state,P001,all
+R575,school_holiday_SA,2025,2025-07-26,2025-07-27,L002,state,P001,all
+R576,school_holiday_SA,2025,2025-09-27,2025-09-28,L002,state,P001,all
+R577,school_holiday_SA,2025,2025-10-11,2025-10-12,L002,state,P001,all
+R578,school_holiday_SA,2025,2026-01-31,2026-02-01,L002,state,P001,all
+R579,school_holiday_SA,2026,2026-04-11,2026-04-12,L002,state,P001,all
+R580,school_holiday_SA,2026,2026-04-18,2026-04-19,L002,state,P001,all
+R581,school_holiday_SA,2026,2026-05-02,2026-05-03,L002,state,P001,all
+R582,school_holiday_SA,2026,2026-07-04,2026-07-05,L002,state,P001,all
+R583,school_holiday_SA,2026,2026-07-11,2026-07-12,L002,state,P001,all
+R584,school_holiday_SA,2026,2026-07-18,2026-07-19,L002,state,P001,all
+R585,school_holiday_SA,2026,2026-07-25,2026-07-26,L002,state,P001,all
+R586,school_holiday_SA,2026,2026-09-26,2026-09-27,L002,state,P001,all
+R587,school_holiday_SA,2026,2026-10-10,2026-10-11,L002,state,P001,all
+R588,school_holiday_SA,2026,2027-01-30,2027-01-31,L002,state,P001,all
+R589,school_holiday_SA,2027,2027-04-10,2027-04-11,L002,state,P001,all
+R590,school_holiday_SA,2027,2027-04-17,2027-04-18,L002,state,P001,all
+R591,school_holiday_SA,2027,2027-05-01,2027-05-02,L002,state,P001,all
+R592,school_holiday_SA,2027,2027-07-03,2027-07-04,L002,state,P001,all
+R593,school_holiday_SA,2027,2027-07-10,2027-07-11,L002,state,P001,all
+R594,school_holiday_SA,2027,2027-07-17,2027-07-18,L002,state,P001,all
+R595,school_holiday_SA,2027,2027-07-24,2027-07-25,L002,state,P001,all
+R596,school_holiday_SA,2027,2027-09-25,2027-09-26,L002,state,P001,all
+R597,school_holiday_SA,2027,2027-10-09,2027-10-10,L002,state,P001,all
+R598,school_holiday_SA,2027,2028-02-05,2028-02-06,L002,state,P001,all
+R599,school_holiday_VIC,2023,2023-04-15,2023-04-16,L001,state,P001,all
+R600,school_holiday_VIC,2023,2023-06-24,2023-06-25,L001,state,P001,all
+R601,school_holiday_VIC,2023,2023-07-01,2023-07-02,L001,state,P001,all
+R602,school_holiday_VIC,2023,2023-07-08,2023-07-09,L001,state,P001,all
+R603,school_holiday_VIC,2023,2023-07-15,2023-07-16,L001,state,P001,all
+R604,school_holiday_VIC,2023,2023-09-16,2023-09-17,L001,state,P001,all
+R605,school_holiday_VIC,2023,2023-09-23,2023-09-24,L001,state,P001,all
+R606,school_holiday_VIC,2023,2023-10-07,2023-10-08,L001,state,P001,all
+R607,school_holiday_VIC,2023,2024-01-13,2024-01-14,L001,state,P001,all
+R608,school_holiday_VIC,2023,2024-01-20,2024-01-21,L001,state,P001,all
+R609,school_holiday_VIC,2023,2024-02-03,2024-02-04,L001,state,P001,all
+R610,school_holiday_VIC,2023,2024-02-10,2024-02-11,L001,state,P001,all
+R611,school_holiday_VIC,2024,2024-04-06,2024-04-07,L001,state,P001,all
+R612,school_holiday_VIC,2024,2024-06-29,2024-06-30,L001,state,P001,all
+R613,school_holiday_VIC,2024,2024-07-06,2024-07-07,L001,state,P001,all
+R614,school_holiday_VIC,2024,2024-07-13,2024-07-14,L001,state,P001,all
+R615,school_holiday_VIC,2024,2024-07-20,2024-07-21,L001,state,P001,all
+R616,school_holiday_VIC,2024,2024-09-21,2024-09-22,L001,state,P001,all
+R617,school_holiday_VIC,2024,2024-10-05,2024-10-06,L001,state,P001,all
+R618,school_holiday_VIC,2024,2024-10-12,2024-10-13,L001,state,P001,all
+R619,school_holiday_VIC,2024,2025-01-11,2025-01-12,L001,state,P001,all
+R620,school_holiday_VIC,2024,2025-01-18,2025-01-19,L001,state,P001,all
+R621,school_holiday_VIC,2024,2025-02-01,2025-02-02,L001,state,P001,all
+R622,school_holiday_VIC,2024,2025-02-08,2025-02-09,L001,state,P001,all
+R623,school_holiday_VIC,2025,2025-04-12,2025-04-13,L001,state,P001,all
+R624,school_holiday_VIC,2025,2025-04-21,2025-04-21,L001,state,P001,all
+R625,school_holiday_VIC,2025,2025-07-05,2025-07-06,L001,state,P001,all
+R626,school_holiday_VIC,2025,2025-07-12,2025-07-13,L001,state,P001,all
+R627,school_holiday_VIC,2025,2025-07-19,2025-07-20,L001,state,P001,all
+R628,school_holiday_VIC,2025,2025-07-26,2025-07-27,L001,state,P001,all
+R629,school_holiday_VIC,2025,2025-09-20,2025-09-21,L001,state,P001,all
+R630,school_holiday_VIC,2025,2025-10-04,2025-10-05,L001,state,P001,all
+R631,school_holiday_VIC,2025,2025-10-11,2025-10-12,L001,state,P001,all
+R632,school_holiday_VIC,2025,2026-01-10,2026-01-11,L001,state,P001,all
+R633,school_holiday_VIC,2025,2026-01-17,2026-01-18,L001,state,P001,all
+R634,school_holiday_VIC,2025,2026-01-31,2026-02-01,L001,state,P001,all
+R635,school_holiday_VIC,2025,2026-02-07,2026-02-08,L001,state,P001,all
+R636,school_holiday_VIC,2026,2026-04-11,2026-04-12,L001,state,P001,all
+R637,school_holiday_VIC,2026,2026-06-27,2026-06-28,L001,state,P001,all
+R638,school_holiday_VIC,2026,2026-07-04,2026-07-05,L001,state,P001,all
+R639,school_holiday_VIC,2026,2026-07-11,2026-07-12,L001,state,P001,all
+R640,school_holiday_VIC,2026,2026-07-18,2026-07-19,L001,state,P001,all
+R641,school_holiday_VIC,2026,2026-09-19,2026-09-20,L001,state,P001,all
+R642,school_holiday_VIC,2026,2026-10-03,2026-10-04,L001,state,P001,all
+R643,school_holiday_VIC,2026,2026-10-10,2026-10-11,L001,state,P001,all
+R644,school_holiday_VIC,2026,2027-01-09,2027-01-10,L001,state,P001,all
+R645,school_holiday_VIC,2026,2027-01-16,2027-01-17,L001,state,P001,all
+R646,school_holiday_VIC,2026,2027-01-30,2027-01-31,L001,state,P001,all
+R647,school_holiday_VIC,2026,2027-02-06,2027-02-07,L001,state,P001,all
+R648,school_holiday_VIC,2027,2027-04-03,2027-04-04,L001,state,P001,all
+R649,school_holiday_VIC,2027,2027-06-26,2027-06-27,L001,state,P001,all
+R650,school_holiday_VIC,2027,2027-07-03,2027-07-04,L001,state,P001,all
+R651,school_holiday_VIC,2027,2027-07-10,2027-07-11,L001,state,P001,all
+R652,school_holiday_VIC,2027,2027-07-17,2027-07-18,L001,state,P001,all
+R653,school_holiday_VIC,2027,2027-09-18,2027-09-19,L001,state,P001,all
+R654,school_holiday_VIC,2027,2027-10-02,2027-10-03,L001,state,P001,all
+R655,school_holiday_VIC,2027,2027-10-09,2027-10-10,L001,state,P001,all
+R656,school_holiday_VIC,2027,2028-01-08,2028-01-09,L001,state,P001,all
+R657,school_holiday_VIC,2027,2028-01-15,2028-01-16,L001,state,P001,all
+R658,school_holiday_VIC,2027,2028-01-29,2028-01-30,L001,state,P001,all
+R659,school_holiday_VIC,2027,2028-02-05,2028-02-06,L001,state,P001,all
+R660,school_holiday_WA,2023,2023-07-01,2023-07-02,L016,state,P001,all
+R661,school_holiday_WA,2023,2023-07-08,2023-07-09,L016,state,P001,all
+R662,school_holiday_WA,2023,2023-07-22,2023-07-23,L016,state,P001,all
+R663,school_holiday_WA,2023,2023-07-29,2023-07-30,L016,state,P001,all
+R664,school_holiday_WA,2023,2023-10-14,2023-10-15,L016,state,P001,all
+R665,school_holiday_WA,2023,2024-01-27,2024-01-28,L016,state,P001,all
+R666,school_holiday_WA,2024,2024-06-29,2024-06-30,L016,state,P001,all
+R667,school_holiday_WA,2024,2024-07-06,2024-07-07,L016,state,P001,all
+R668,school_holiday_WA,2024,2024-07-20,2024-07-21,L016,state,P001,all
+R669,school_holiday_WA,2024,2024-07-27,2024-07-28,L016,state,P001,all
+R670,school_holiday_WA,2024,2024-10-12,2024-10-13,L016,state,P001,all
+R671,school_holiday_WA,2024,2025-02-01,2025-02-02,L016,state,P001,all
+R672,school_holiday_WA,2025,2025-01-18,2025-01-19,L016,state,P001,all
+R673,school_holiday_WA,2025,2025-02-08,2025-02-09,L016,state,P001,all
+R674,school_holiday_WA,2025,2025-04-12,2025-04-13,L016,state,P001,all
+R675,school_holiday_WA,2025,2025-07-05,2025-07-06,L016,state,P001,all
+R676,school_holiday_WA,2025,2025-07-12,2025-07-13,L016,state,P001,all
+R677,school_holiday_WA,2025,2025-07-26,2025-07-27,L016,state,P001,all
+R678,school_holiday_WA,2025,2025-08-02,2025-08-03,L016,state,P001,all
+R679,school_holiday_WA,2025,2025-10-18,2025-10-19,L016,state,P001,all
+R680,school_holiday_WA,2025,2026-01-31,2026-02-01,L016,state,P001,all
+R681,school_holiday_WA,2026,2026-01-17,2026-01-18,L016,state,P001,all
+R682,school_holiday_WA,2026,2026-02-07,2026-02-08,L016,state,P001,all
+R683,school_holiday_WA,2026,2026-04-11,2026-04-12,L016,state,P001,all
+R684,school_holiday_WA,2026,2026-07-04,2026-07-05,L016,state,P001,all
+R685,school_holiday_WA,2026,2026-07-11,2026-07-12,L016,state,P001,all
+R686,school_holiday_WA,2026,2026-07-25,2026-07-26,L016,state,P001,all
+R687,school_holiday_WA,2026,2026-08-01,2026-08-02,L016,state,P001,all
+R688,school_holiday_WA,2026,2026-10-17,2026-10-18,L016,state,P001,all
+R689,school_holiday_WA,2026,2027-01-30,2027-01-31,L016,state,P001,all
+R690,school_holiday_WA,2027,2027-01-16,2027-01-17,L016,state,P001,all
+R691,school_holiday_WA,2027,2027-02-06,2027-02-07,L016,state,P001,all
+R692,school_holiday_WA,2027,2027-04-10,2027-04-11,L016,state,P001,all
+R693,school_holiday_WA,2027,2027-07-03,2027-07-04,L016,state,P001,all
+R694,school_holiday_WA,2027,2027-07-10,2027-07-11,L016,state,P001,all
+R695,school_holiday_WA,2027,2027-07-24,2027-07-25,L016,state,P001,all
+R696,school_holiday_WA,2027,2027-07-31,2027-08-01,L016,state,P001,all
+R697,school_holiday_WA,2027,2027-10-16,2027-10-17,L016,state,P001,all
+R698,school_holiday_WA,2027,2028-01-29,2028-01-30,L016,state,P001,all
